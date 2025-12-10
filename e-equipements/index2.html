@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Équipements – Pathologies du Bâtiment</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #0077c8, #00aeef);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            height: 50px;
+            position: absolute;
+            left: 20px;
+            top: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        /* NAVBAR HORIZONTALE */
+        nav {
+            background: #2c3e50;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00aeef;
+        }
+
+        /* SIDEBAR BURGER */
+        .sidebar {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #34495e;
+            overflow-x: hidden;
+            transition: 0.3s;
+            padding-top: 60px;
+        }
+
+        .sidebar a {
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #fff;
+            display: block;
+            transition: 0.2s;
+        }
+
+        .sidebar a:hover {
+            background: #00aeef;
+        }
+
+        .burger {
+            font-size: 30px;
+            cursor: pointer;
+            color: #fff;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0077c8;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="logo.png" alt="Logo">
+        <h1>Équipements – Pathologies du Bâtiment</h1>
+        <p>Analyser, diagnostiquer et prévenir les désordres techniques</p>
+        <span class="burger" onclick="openNav()">☰</span>
+    </header>
+
+    <!-- NAVBAR HORIZONTALE -->
+    <nav>
+        <a href="#objectif">Objectif</a>
+        <a href="#raison">Raison</a>
+        <a href="#pages">Pages</a>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <div id="mySidebar" class="sidebar">
+        <a href="javascript:void(0)" onclick="closeNav()">✖ Fermer</a>
+        <a href="#objectif">🎯 Objectif</a>
+        <a href="#raison">📌 Raison</a>
+        <a href="#pages">📂 Pages</a>
+    </div>
+
+    <!-- SECTIONS -->
+    <section id="objectif">
+        <h2>🎯 Objectif de l’application</h2>
+        <p>Notre site a pour objectif de fournir aux professionnels et apprentis du bâtiment des outils
+            pédagogiques clairs et interactifs pour comprendre, diagnostiquer et prévenir les pathologies
+            liées aux équipements techniques.</p>
+    </section>
+
+    <section id="raison">
+        <h2>📌 Raison d’être</h2>
+        <p>Les désordres techniques dans les équipements (chauffage, ventilation, photovoltaïque, etc.)
+            peuvent avoir des conséquences graves sur la sécurité, le confort et la durabilité des bâtiments.
+            Notre application centralise les fiches pathologies pour faciliter la formation et l’intervention
+            sur le terrain.</p>
+    </section>
+
+    <section id="pages">
+        <h2>📂 Les différentes pages</h2>
+        <ul>
+            <li><a href="chauffage-sol-eau-chaude.html">Chauffage sol eau chaude</a></li>
+            <li><a href="chauffage-sol-rayonnant-electrique.html">Chauffage sol rayonnant électrique</a></li>
+            <li><a href="cheminees-foyer-ferme-inserts.html">Cheminées, foyers fermés, inserts</a></li>
+            <li><a href="condensations-logements.html">Condensations logements</a></li>
+            <li><a href="corrosion-circuits-eau-sanitaire-acier.html">Corrosion circuits eau sanitaire acier</a></li>
+            <li><a href="corrosion-embouage-circuits-chauffage.html">Corrosion & embouage circuits chauffage</a></li>
+            <li><a href="defauts-isolation-acoustique.html">Défauts isolation acoustique</a></li>
+            <li><a href="desordres-conduits-fumee-bistrage-souche.html">Désordres conduits fumée & bistrage</a></li>
+            <li><a href="e13-photovoltaique.html">Installations photovoltaïques intégrées (E.13)</a></li>
+            <li><a href="e14-photovoltaique.html">Installations photovoltaïques surimposées (E.14)</a></li>
+            <li><a href="e15-chauffe-eau.html">Chauffe-eau solaires individuels (E.15)</a></li>
+            <li><a href="fuites-canalisations-cuivre.html">Fuites canalisations cuivre</a></li>
+            <li><a href="pac-air-eau.html">Pompe à chaleur air/eau</a></li>
+            <li><a href="pac-geothermique.html">Pompe à chaleur géothermique</a></li>
+            <li><a href="vmc-simple-double-flux.html">VMC simple/double flux</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Application pédagogique sur les pathologies des équipements du bâtiment
+    </footer>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidebar").style.width = "250px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidebar").style.width = "0";
+        }
+    </script>
+</body>
+
+</html>

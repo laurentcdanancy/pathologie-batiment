@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien & Maintenance – Toitures terrasses : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #34495e, #2c3e50);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #34495e;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #34495e;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #2c3e50;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Entretien & Maintenance – Toitures terrasses</h1>
+        <p>Prévenir les infiltrations et prolonger la durabilité des toitures plates</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Sans entretien régulier, les toitures terrasses présentent rapidement :</p>
+        <ul>
+            <li>❌ Infiltrations d’eau par défaut d’étanchéité.</li>
+            <li>❌ Stagnation d’eau due à pentes insuffisantes ou évacuations bouchées.</li>
+            <li>❌ Dégradations des revêtements (membranes, isolants).</li>
+            <li>❌ Risques structurels liés à surcharge d’eau ou végétation.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Domaine</th>
+                <th>Problème</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité</strong></td>
+                <td>Fissures, cloques</td>
+                <td>Vieillissement des membranes, absence de reprise périodique</td>
+            </tr>
+            <tr>
+                <td><strong>Évacuation</strong></td>
+                <td>Stagnation d’eau</td>
+                <td>Gouttières et descentes obstruées, pentes insuffisantes</td>
+            </tr>
+            <tr>
+                <td><strong>Isolation</strong></td>
+                <td>Humidité dans isolant</td>
+                <td>Infiltrations non détectées, absence de pare-vapeur</td>
+            </tr>
+            <tr>
+                <td><strong>Structure</strong></td>
+                <td>Surcharge / fissuration</td>
+                <td>Accumulation d’eau, végétation non maîtrisée</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('etancheite')">Fissures / cloques étanchéité</button>
+            <button class="btn" onclick="diagnostic('evacuation')">Stagnation d’eau</button>
+            <button class="btn" onclick="diagnostic('isolation')">Humidité isolant</button>
+            <button class="btn" onclick="diagnostic('structure')">Fissuration structure</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Étanchéité :</strong> Inspection annuelle, reprise des joints et membranes.</li>
+            <li><strong>Évacuation :</strong> Nettoyage régulier des évacuations, contrôle des pentes.</li>
+            <li><strong>Isolation :</strong> Vérifier pare-vapeur, remplacer isolant humide.</li>
+            <li><strong>Structure :</strong> Éviter surcharge d’eau, contrôler végétation sur toiture.</li>
+            <li><strong>Organisation :</strong> Carnet d’entretien spécifique aux toitures terrasses.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Négliger l’entretien, laisser stagnation d’eau, ignorer fissures.</li>
+            <li class="good">✅ Essentiel : Inspection régulière, nettoyage évacuations, reprise étanchéité selon DTU.
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Entretien & Maintenance – Toitures terrasses
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'etancheite': res = "👉 Étanchéité : vérifier membranes, joints et reprendre périodiquement."; break;
+                case 'evacuation': res = "👉 Évacuation : nettoyer gouttières et descentes, contrôler pentes."; break;
+                case 'isolation': res = "👉 Isolation : vérifier pare-vapeur, remplacer isolant humide."; break;
+                case 'structure': res = "👉 Structure : éviter surcharge d’eau, contrôler fissures et végétation."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

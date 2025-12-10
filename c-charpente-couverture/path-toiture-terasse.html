@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Toitures-Terrasses : Le point faible des Relevés</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Toitures-Terrasses : Le point faible des Relevés</h1>
+        <p>Décollements, déchirures et défauts de protection en périphérie</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>La majorité des infiltrations sur les toitures-terrasses provient des <strong>relevés d'étanchéité</strong>
+            (la remontée de l'étanchéité sur l'acrotère ou le mur périphérique). C'est le point névralgique de
+            l'étanchéité.</p>
+        <p><strong>Rôle :</strong> Empêcher l'eau de pénétrer par les côtés. Il doit être adhérent et protégé.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Pathologies Fréquentes</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Cause technique</th>
+                <th>Risque</th>
+            </tr>
+            <tr>
+                <td><strong>Décollement</strong></td>
+                <td>Support humide (pression vapeur), mauvaise imprégnation (primaire manquant), ou support trop lisse
+                    (glacé).</td>
+                <td>L'eau s'infiltre derrière le relevé et passe sous l'étanchéité principale.</td>
+            </tr>
+            <tr>
+                <td><strong>Déchirure / Cisaillement</strong></td>
+                <td>Absence de joint périphérique entre la protection (dalles/gravier) et le relevé. Poussée thermique
+                    des matériaux.</td>
+                <td>Rupture de la membrane dans l'angle (gorge).</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut en tête</strong></td>
+                <td>Absence de protection (solin, couvertine, engravure) ou fixation défaillante.</td>
+                <td>Ruissellement le long du mur qui passe derrière le relevé.</td>
+            </tr>
+            <tr>
+                <td><strong>Débordement (Terrasse Jardin)</strong></td>
+                <td>Tassement de la terre mal anticipé ou niveau de terre trop haut.</td>
+                <td>L'eau passe au-dessus du relevé.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel défaut constatez-vous ?</p>
+            <button class="btn" onclick="diagnostic('decolle')">Relevé qui "baille" ou se décolle</button>
+            <button class="btn" onclick="diagnostic('gravier')">Gravier collé contre le relevé</button>
+            <button class="btn" onclick="diagnostic('antenne')">Pied d'antenne/Parabole percé</button>
+            <button class="btn" onclick="diagnostic('jardin')">Terre au ras du relevé</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Mise en œuvre</h2>
+
+        <h3>1. Conception des Relevés</h3>
+        <ul>
+            <li><strong>Hauteur minimale :</strong> Généralement 15 cm au-dessus de la protection (gravier/dalles).</li>
+            <li><strong>Protection en tête :</strong> Obligatoire (Béquet, Solin métallique, Engravure ou Couvertine)
+                pour empêcher l'eau de passer derrière.</li>
+            <li><strong>Protection mécanique :</strong> Si la terrasse est accessible, le relevé doit être protégé des
+                chocs (dalle sur plot, autoprotection alu).</li>
+        </ul>
+
+        <h3>2. Isolation (RT 2012)</h3>
+        <ul>
+            <li>L'isolation des acrotères est fréquente pour éviter les ponts thermiques.</li>
+            <li><strong>Important :</strong> Compartimenter l'isolant du relevé par rapport à la partie courante pour
+                limiter les dégâts en cas de fuite.</li>
+        </ul>
+
+        <h3>3. Entretien</h3>
+        <ul>
+            <li class="good">Nettoyage annuel obligatoire (Contrat d'entretien).</li>
+            <li>Surveiller les interventions tierces (Antennistes, Climatiseurs) qui percent souvent l'étanchéité sans
+                précaution.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Erreur fréquente : Laisser la protection lourde (dalles béton ou gravier) pousser
+                directement contre le relevé sans joint souple. Le cisaillement est garanti.</li>
+            <li class="good">✅ Indispensable : Respecter la hauteur de relevé (> 15cm) et protéger systématiquement la
+                tête du relevé (solin/engravure).</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.11 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'decolle': res = "👉 Cause : Défaut d'adhérence (support humide/sale) ou protection en tête défaillante."; break;
+                case 'gravier': res = "👉 Risque : Cisaillement de la membrane. Il faut un joint souple/imputrescible entre gravier et relevé."; break;
+                case 'antenne': res = "👉 Cause tiers : L'étanchéité a été percée après coup. À réparer d'urgence."; break;
+                case 'jardin': res = "👉 Risque : Débordement. Le niveau de terre est trop haut par rapport à l'étanchéité."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

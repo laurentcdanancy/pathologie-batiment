@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Déformations Charpentes Bois Traditionnelles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Déformations des Charpentes Bois Traditionnelles</h1>
+        <p>Assemblées sur chantier : Flexion, Fluage et Glissement d'assemblage</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Contrairement aux fermettes (sinistres brutaux), les déformations des charpentes traditionnelles sont souvent
+            progressives et affectent surtout l'esthétique (creux de toiture, plafond fléchi). Toutefois, un
+            sous-dimensionnement peut mener à des ruptures ou désordres structurels graves.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Types de Déformations et Causes</h2>
+        <table>
+            <tr>
+                <th>Type d'élément</th>
+                <th>Phénomène</th>
+                <th>Cause technique</th>
+            </tr>
+            <tr>
+                <td><strong>Éléments fléchis</strong><br>(Pannes, Chevrons)</td>
+                <td>Flexion excessive (flèche).</td>
+                <td>Sous-dimensionnement par rapport aux normes (Eurocode 5).<br>Fluage (déformation lente sous charge
+                    constante).<br>Pose en "flexion déviée" (panne inclinée selon la pente sans reprise transversale).
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Systèmes triangulés</strong><br>(Fermes)</td>
+                <td>Affaissement global.</td>
+                <td>Glissement des assemblages (boulons, clous) lors de la mise en charge.<br>Jeu trop important dans
+                    les perçages.</td>
+            </tr>
+            <tr>
+                <td><strong>Bois humide</strong></td>
+                <td>Gerces, vrillage, retrait important.</td>
+                <td>Pose de bois trop humide qui sèche en place (facteur aggravant les déformations).</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel défaut constatez-vous ?</p>
+            <button class="btn" onclick="diagnostic('creux')">Toiture creuse au milieu (Flèche)</button>
+            <button class="btn" onclick="diagnostic('fente')">Bois fendu (Gerces de séchage)</button>
+            <button class="btn" onclick="diagnostic('jeu')">Jeu dans les boulons / Assemblages</button>
+            <button class="btn" onclick="diagnostic('poutre')">Poutre vrillée ou déversée</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Dimensionnement</h2>
+
+        <h3>1. Limites de déformation (Eurocode 5)</h3>
+        <ul>
+            <li><strong>1/150 :</strong> Consoles (auvents).</li>
+            <li><strong>1/200 :</strong> Chevrons / Liteaux.</li>
+            <li><strong>1/300 :</strong> Pannes.</li>
+            <li><strong>1/400 :</strong> Éléments supportant une circulation ou remplissage.</li>
+            <li><strong>1/500 :</strong> Poutres porteuses principales (reprise de charge).</li>
+        </ul>
+
+        <h3>2. Mise en œuvre</h3>
+        <ul>
+            <li><strong>Choix du bois :</strong> Respecter la classe mécanique (C18, C24...) et la classe d'emploi
+                (humidité, insectes).</li>
+            <li><strong>Humidité :</strong> Utiliser des bois secs (proches de l'équilibre hygroscopique final) pour
+                éviter le retrait violent.</li>
+            <li><strong>Assemblages :</strong> Ajuster au plus juste les perçages (limiter le jeu) et utiliser des
+                organes de fixation adaptés (boulons, crampons) protégés contre la corrosion.</li>
+            <li><strong>Flexion déviée :</strong> Attention aux pannes posées inclinées (déversées). Elles fléchissent
+                dans les deux sens (vertical et latéral). Il faut les brider (échantignolles, lien).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Erreur fréquente : Sous-estimer le fluage (déformation dans le temps sous charge
+                permanente) et le glissement des assemblages (les boulons bougent un peu à la mise en charge).</li>
+            <li class="good">✅ Indispensable : Traiter préventivement les bois contre les insectes (Termites,
+                Capricornes) selon la région. Un bois mangé perd sa résistance mécanique.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.01 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'creux': res = "👉 Cause : Sous-dimensionnement ou fluage excessif. Vérifier la flèche admissible (ex: 1/300)."; break;
+                case 'fente': res = "👉 Cause : Bois posé trop humide. Retrait hydrique. Vérifier si la fente traverse une zone d'assemblage (danger)."; break;
+                case 'jeu': res = "👉 Cause : Glissement d'assemblage. Les perçages étaient trop grands ou le bois a séché. Resserrer si possible."; break;
+                case 'poutre': res = "👉 Cause : Flexion déviée ou déversement. Manque d'entretoise ou de blocage latéral."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

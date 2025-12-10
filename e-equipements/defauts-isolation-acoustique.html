@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Défauts d’isolation acoustique : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Défauts d’isolation acoustique</h1>
+        <p>Pathologies et diagnostic des bruits dans les bâtiments</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les défauts d’isolation acoustique entraînent nuisances sonores malgré parfois le respect de la
+            réglementation.
+            Les bruits se répartissent en quatre familles : bruits aériens, bruits d’impact, bruits d’équipements, et
+            réverbération interne.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de bruit</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Bruits aériens</strong></td>
+                <td>Parois trop légères, absence de prise en compte des transmissions latérales, défauts de
+                    calfeutrement.</td>
+                <td>Propagation directe ou indirecte, perte d’affaiblissement acoustique.</td>
+            </tr>
+            <tr>
+                <td><strong>Bruits d’impact</strong></td>
+                <td>Mauvais choix de sous-couches résilientes, ponts phoniques accidentels.</td>
+                <td>Transmission des chocs aux logements voisins.</td>
+            </tr>
+            <tr>
+                <td><strong>Bruits d’équipements</strong></td>
+                <td>Équipements trop bruyants, mauvais emplacement (ascenseur, chaudière murale).</td>
+                <td>Nuisances sonores permanentes.</td>
+            </tr>
+            <tr>
+                <td><strong>Réverbération</strong></td>
+                <td>Absence de traitement acoustique des surfaces intérieures.</td>
+                <td>Amplification du bruit dans la pièce.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel type de bruit est constaté ?</p>
+            <button class="btn" onclick="diagnostic('aerien')">Bruits aériens</button>
+            <button class="btn" onclick="diagnostic('impact')">Bruits d’impact</button>
+            <button class="btn" onclick="diagnostic('equipement')">Bruits d’équipements</button>
+            <button class="btn" onclick="diagnostic('reverb')">Réverbération</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Appliquer la réglementation acoustique (arrêtés de 1996, 1999, 2003, 2012, 2017).</li>
+            <li>Vérifier l’étanchéité à l’air des parois et menuiseries.</li>
+            <li>Choisir des sous-couches résilientes performantes et durables.</li>
+            <li>Désolidariser les équipements bruyants des parois légères.</li>
+            <li>Traiter les jonctions et points singuliers pour limiter transmissions solidiennes.</li>
+            <li>Prévoir ventilation et drainage corrects pour éviter condensation et bruit parasite.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Mauvais choix de matériaux, absence de calfeutrement, équipements trop
+                bruyants.</li>
+            <li class="good">✅ Essentiel : Respecter réglementation acoustique, assurer désolidarisation et étanchéité à
+                l’air.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.16 "Défauts d’isolation acoustique" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'aerien': res = "👉 Bruits aériens : propagation directe ou latérale, défauts de calfeutrement."; break;
+                case 'impact': res = "👉 Bruits d’impact : mauvais choix de sous-couches résilientes, ponts phoniques."; break;
+                case 'equipement': res = "👉 Bruits d’équipements : équipements trop bruyants ou mal placés."; break;
+                case 'reverb': res = "👉 Réverbération : absence de traitement acoustique des surfaces intérieures."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

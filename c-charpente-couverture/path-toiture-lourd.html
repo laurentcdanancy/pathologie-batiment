@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Protection Lourde : Risques en Toiture-Terrasse</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Protection Lourde en Toiture-Terrasse Accessible</h1>
+        <p>Pathologies liées aux Dalles Béton et Dalles sur Plots</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>La protection lourde (dalle béton, chape, dalles sur plots) permet de rendre une toiture accessible
+            (circulation piétonne/véhicule) et de protéger l'étanchéité.</p>
+        <p><strong>Paradoxe :</strong> C'est parfois cette protection, censée protéger, qui blesse et perce l'étanchéité
+            si elle est mal conçue ou mal réalisée.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes de Désordres</h2>
+        <table>
+            <tr>
+                <th>Type de Protection</th>
+                <th>Défaut</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Chape / Dalle Béton</strong></td>
+                <td>Défaut de fractionnement (joints).</td>
+                <td>Dilatation/Retrait du béton → Fissuration de la dalle → Déchirure de l'étanchéité dessous.</td>
+            </tr>
+            <tr>
+                <td><strong>Chape / Dalle Béton</strong></td>
+                <td>Absence de désolidarisation.</td>
+                <td>Le béton frotte directement sur l'étanchéité lors des mouvements thermiques = Usure et percement.
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Dalles sur Plots</strong></td>
+                <td>Débris sous le plot (clou, gravier).</td>
+                <td>Le plot poinçonne et perce l'étanchéité sous le poids.</td>
+            </tr>
+            <tr>
+                <td><strong>Dalles sur Plots</strong></td>
+                <td>Surcharge ponctuelle (Jardinière lourde).</td>
+                <td>Poinçonnement du revêtement ou écrasement de l'isolant.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel problème visible sur la terrasse ?</p>
+            <button class="btn" onclick="diagnostic('fissure')">Dalle béton fissurée / cassée</button>
+            <button class="btn" onclick="diagnostic('arete')">Dalle sur plot touche le mur</button>
+            <button class="btn" onclick="diagnostic('boue')">Eau stagne sous dalles sur plots</button>
+            <button class="btn" onclick="diagnostic('lourd')">Gros pots de fleurs sur plots</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Mise en œuvre</h2>
+
+        <h3>1. Protection Coulée (Béton/Chape)</h3>
+        <ul>
+            <li><strong>Fractionnement :</strong> Joints obligatoires tous les 4m maximum ou par surface de 10 m².</li>
+            <li><strong>Désolidarisation :</strong> Interposer une couche de glissement (lit de sable, géotextile ou
+                film) entre l'étanchéité et le béton.</li>
+            <li><strong>Joint périphérique :</strong> Laisser un espace de 2 cm minimum entre la dalle et le relevé
+                d'étanchéité.</li>
+        </ul>
+
+        <h3>2. Dalles sur Plots</h3>
+        <ul>
+            <li><strong>Propreté :</strong> Balayer parfaitement l'étanchéité avant de poser les plots (risque de
+                clou/caillou).</li>
+            <li><strong>Écartement :</strong> Laisser un jeu (3 à 10 mm) entre les dalles et les émergences pour ne pas
+                blesser les relevés.</li>
+            <li><strong>Entretien :</strong> Nettoyer régulièrement sous les dalles (soulever) pour éviter
+                l'encrassement des évacuations d'eau.</li>
+        </ul>
+
+        <h3>3. Lames Bois</h3>
+        <ul>
+            <li>Prévoir des trappes ou systèmes amovibles pour accéder aux naissances d'eaux pluviales et nettoyer.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Erreur fréquente : Couler une dalle béton directement sur l'étanchéité sans couche de
+                désolidarisation. Les mouvements thermiques du béton déchireront l'étanchéité.</li>
+            <li class="good">✅ Indispensable : Nettoyer le support comme un bloc opératoire avant de poser des plots. Un
+                simple gravier sous un plot peut percer l'étanchéité à terme.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.12 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'fissure': res = "👉 Cause : Défaut de fractionnement ou épaisseur insuffisante. Risque d'infiltration dessous."; break;
+                case 'arete': res = "👉 Risque : L'arête de la dalle va entailler le relevé d'étanchéité. Écarter de 10mm."; break;
+                case 'boue': res = "👉 Cause : Défaut d'entretien. Les joints sont bouchés par la végétation. Risque de débordement."; break;
+                case 'lourd': res = "👉 Risque : Poinçonnement. Vérifier si l'isolant et l'étanchéité supportent cette charge concentrée."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>VMC simple et double flux : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Adaptation de la couleur au thème de la fiche (Cyan/Bleu) */
+            background: linear-gradient(135deg, #00aeef, #0077c8);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0077c8;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #00aeef;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #0077c8;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>VMC simple et double flux</h1>
+        <p>Pathologies : Dimensionnement, bruit, condensation et entretien</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>La VMC doit assurer un renouvellement d'air sain tout en maîtrisant les déperditions thermiques.
+            Les systèmes optimisés (Hygroréglable, Double Flux) sont sensibles aux défauts de conception et
+            d'installation.
+            Les principaux problèmes sont l'apparition de moisissures (débit insuffisant), les nuisances sonores, et les
+            dégâts des eaux (condensation dans les gaines).</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Problème</th>
+                <th>Origine Technique</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Condensation / Moisissures</strong></td>
+                <td>Mauvais dimensionnement, gaines écrasées, points bas non drainés.</td>
+                <td>Air vicié mal extrait, accumulation d'eau dans les gaines (risque de rupture).</td>
+            </tr>
+            <tr>
+                <td><strong>Bruit (Sifflement)</strong></td>
+                <td>Vitesse d'air excessive, gaines trop courtes, absence de pièges à son.</td>
+                <td>Inconfort acoustique, arrêt volontaire de la VMC par l'occupant.</td>
+            </tr>
+            <tr>
+                <td><strong>Courants d'air froid</strong></td>
+                <td>Entrées d'air ou bouches d'insufflation mal positionnées (ex: au-dessus d'un lit).</td>
+                <td>Inconfort thermique, obstruction des entrées d'air par l'occupant.</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut d'entretien</strong></td>
+                <td>Filtres inaccessibles, encrassement des bouches.</td>
+                <td>Baisse de débit, perte d'efficacité, air malsain.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel défaut constatez-vous ?</p>
+            <button class="btn" onclick="diagnostic('eau')">Eau dans les gaines</button>
+            <button class="btn" onclick="diagnostic('bruit')">Bruit / Sifflement</button>
+            <button class="btn" onclick="diagnostic('air')">Courant d'air gênant</button>
+            <button class="btn" onclick="diagnostic('moisissure')">Moisissures aux murs</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Réseau :</strong> Éviter les coudes brusques, les écrasements et les points bas (sauf si
+                drainés).</li>
+            <li><strong>Isolation :</strong> Calorifuger les gaines passant en zone froide (combles) pour éviter la
+                condensation.</li>
+            <li><strong>Acoustique :</strong> Dimensionner pour une vitesse d'air faible, utiliser des manchettes
+                souples et des plots antivibratiles.</li>
+            <li><strong>Entretien :</strong> Prévoir un accès facile au caisson et aux filtres (trappe de visite
+                suffisante).</li>
+            <li><strong>Détalonnage :</strong> Laisser un passage d'air sous les portes (1 à 2 cm) pour la circulation.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Gaine souple écrasée ou formant une poche d'eau (point bas), groupe VMC
+                inaccessible, entrées d'air bouchées.</li>
+            <li class="good">✅ Essentiel : Respecter les pertes de charge au calcul, calorifuger les gaines hors volume
+                chauffé et nettoyer les filtres régulièrement.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.08 "VMC simple et double flux" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'eau': res = "👉 Condensation : Gaine non isolée en zone froide ou point bas non drainé. Risque de rupture de gaine."; break;
+                case 'bruit': res = "👉 Acoustique : Vitesse d'air trop élevée ou moteur mal suspendu. Vérifier le dimensionnement et les fixations."; break;
+                case 'air': res = "👉 Inconfort : Bouche d'insufflation mal placée ou débit trop fort. Vérifier l'équilibrage du réseau."; break;
+                case 'moisissure': res = "👉 Débit insuffisant : Gaine écrasée, filtre encrassé ou entrée d'air bouchée. L'humidité n'est pas évacuée."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

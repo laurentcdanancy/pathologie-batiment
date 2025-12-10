@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Revêtements extérieurs sur ouvrages neufs : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Revêtements extérieurs sur ouvrages neufs</h1>
+        <p>Pathologies et diagnostic en Métropole et Outre-Mer</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Dans les DROM, les revêtements extérieurs sont majoritairement des peintures d’imperméabilité, les enduits
+            monocouches étant peu adaptés aux conditions climatiques (pluies, vents, embruns).</p>
+        <p>En Métropole, les peintures d’imperméabilité sont utilisées en réfection après stabilisation des ouvrages. En
+            Outre-Mer, elles sont appliquées dès la construction neuve pour compenser les fissurations précoces.</p>
+        <p>Les enduits monocouches se dégradent rapidement en climat tropical, perdent leur rôle de coupure capillaire
+            et favorisent les infiltrations.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Enduits monocouches</strong></td>
+                <td>Faïençage, fissuration, brûlage, décollement, conditions climatiques sévères.</td>
+                <td>Vieillissement accéléré, infiltration directe vers l’enduit intérieur.</td>
+            </tr>
+            <tr>
+                <td><strong>Peintures d’imperméabilité</strong></td>
+                <td>Épaisseur insuffisante, défauts de renfort aux points singuliers (nez de dalle, acrotères,
+                    ouvertures).</td>
+                <td>Fissures infiltrantes, cloquages, migration d’eau derrière le complexe.</td>
+            </tr>
+            <tr>
+                <td><strong>Supports</strong></td>
+                <td>Fissuration anormale du béton (retrait, défaut de vibration, ferraillage insuffisant).</td>
+                <td>Décollement ou fissuration du ravalement.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('enduit')">Enduit monocouche</button>
+            <button class="btn" onclick="diagnostic('peinture')">Peinture d’imperméabilité</button>
+            <button class="btn" onclick="diagnostic('support')">Support fissuré</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Reconnaître les zones sensibles (points singuliers : ouvertures, acrotères, reprises de bétonnage).</li>
+            <li>Respecter les épaisseurs préconisées (I2, I3, I4 selon fissuration).</li>
+            <li>Coordonner les corps d’état pour assurer les entoilages avant pose d’équipements.</li>
+            <li>Vérifier quantité et épaisseur de peinture posée.</li>
+            <li>Réaliser un diagnostic complet du clos et du couvert avant ravalement.</li>
+            <li>Utiliser le bon rouleau pour déposer la charge adaptée.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Enduits monocouches en climat tropical, absence d’entoilage, épaisseur
+                insuffisante.</li>
+            <li class="good">✅ Essentiel : Privilégier peintures d’imperméabilité, respecter DTU et préconisations
+                fournisseurs, garantir entoilage des points singuliers.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.05 "Revêtements extérieurs sur ouvrages neufs" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'enduit': res = "👉 Désordre : Enduit monocouche (faïençage, fissuration, décollement en climat tropical)."; break;
+                case 'peinture': res = "👉 Désordre : Peinture d’imperméabilité (épaisseur insuffisante, défauts de renfort aux points singuliers)."; break;
+                case 'support': res = "👉 Désordre : Support fissuré (retrait du béton, défaut de vibration ou ferraillage)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

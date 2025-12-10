@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Condensation Toitures Métalliques</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Condensation en sous-face des couvertures métalliques</h1>
+        <p>Diagnostic et traitement des toitures froides et chaudes</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les couvertures métalliques (bac acier) sont non poreuses et très conductrices. Lorsqu'il fait froid dehors
+            et humide dedans, la vapeur condense sous le métal.</p>
+        <p><strong>Conséquences :</strong> Gouttes d'eau ("pluie intérieure"), isolant détrempé, effondrement de
+            faux-plafonds, corrosion.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes Principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Explication</th>
+            </tr>
+            <tr>
+                <td><strong>Défaut de Ventilation (Toiture froide)</strong></td>
+                <td>L'air humide stagne sous le bac acier. Au contact du métal froid (point de rosée), il condense.</td>
+            </tr>
+            <tr>
+                <td><strong>Hygrométrie excessive</strong></td>
+                <td>Locaux mal ventilés (panne VMC) ou activité produisant trop de vapeur pour le type de toiture.</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut de Pare-vapeur</strong></td>
+                <td>Discontinuité, percement ou absence de pare-vapeur : la vapeur migre dans l'isolant et touche le
+                    métal.</td>
+            </tr>
+            <tr>
+                <td><strong>Ponts thermiques (Panneaux sandwich)</strong></td>
+                <td>Condensation sur les fixations traversantes ou aux jonctions mal isolées.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif (Quel type de toit ?)</h2>
+        <div class="diagnostic">
+            <p><strong>Configuration :</strong> Où est l'isolant ?</p>
+            <button class="btn" onclick="diagnostic('froide')">Isolant SOUS pannes (Toiture Froide)</button>
+            <button class="btn" onclick="diagnostic('chaude')">Isolant ENTRE/SUR pannes (Toiture Chaude)</button>
+            <button class="btn" onclick="diagnostic('sandwich')">Panneau Sandwich</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques selon le DTU 40.35</h2>
+
+        <h3>1. Toiture Froide (Isolant sous pannes)</h3>
+        <ul>
+            <li><strong>Principe :</strong> Lame d'air ventilée avec l'extérieur entre l'isolant et le bac.</li>
+            <li><strong>Obligation :</strong> Utiliser un <strong>régulateur de condensation</strong> (feutre
+                anticondensation) sous le bac OU assurer une ventilation massive (1/500 de la surface).</li>
+            <li><strong>Risque :</strong> Si la ventilation est bouchée ou absente = Sinistre garanti.</li>
+        </ul>
+
+        <h3>2. Toiture Chaude (Isolant sur/entre pannes)</h3>
+        <ul>
+            <li><strong>Principe :</strong> L'isolant est collé au bac. Pas de lame d'air ventilée.</li>
+            <li><strong>Obligation :</strong> Le pare-vapeur doit être continu sous l'isolant.</li>
+            <li><strong>Étanchéité :</strong> Utiliser des closoirs pour empêcher l'air extérieur d'entrer sous le bac.
+            </li>
+        </ul>
+
+        <h3>3. Plaques éclairantes</h3>
+        <p class="danger">Attention : Les plaques translucides simple peau sont des "points froids" sans pare-vapeur. La
+            condensation y est inévitable par temps froid.</p>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Erreur fréquente : Oublier de ventiler la lame d'air en toiture froide (isolant sous
+                panne). La laine de verre devient une éponge.</li>
+            <li class="good">✅ Essentiel : Adapter la conception à l'hygrométrie du local (Faible, Moyenne, Forte). Un
+                entrepôt ne se couvre pas comme une piscine !</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.07 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'froide': res = "👉 Toiture Froide : Ventilation OBLIGATOIRE de la sous-face + Régulateur de condensation recommandé."; break;
+                case 'chaude': res = "👉 Toiture Chaude : Aucune lame d'air ventilée. Soigner l'étanchéité à l'air et le pare-vapeur."; break;
+                case 'sandwich': res = "👉 Panneau Sandwich : Traiter les ponts thermiques aux jonctions. Attention aux fixations traversantes."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

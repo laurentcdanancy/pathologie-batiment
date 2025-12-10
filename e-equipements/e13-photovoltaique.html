@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Installations Photovoltaïques : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Thème solaire : Jaune/Orange */
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #e67e22;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #f39c12;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #e67e22;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Installations Photovoltaïques</h1>
+        <p>Raccordées au réseau et intégrées au bâtiment : Étanchéité et Risques électriques</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Deux types majeurs de dommages apparaissent après l’intégration de modules photovoltaïques en toiture :</p>
+        <ul>
+            <li>❌ Défauts d’étanchéité liés à la couverture photovoltaïque.</li>
+            <li>❌ Départs d’incendie dus au circuit électrique.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de problème</th>
+                <th>Problème Technique</th>
+                <th>Cause Racine</th>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité</strong></td>
+                <td>Infiltrations par rives ou abergements.</td>
+                <td>Mauvaise mise en œuvre, absence d’écran sous-toiture, défaut de planéité.</td>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité</strong></td>
+                <td>Défaut sur rails drainants.</td>
+                <td>Parallélisme non respecté, diagonales mal contrôlées, jeux de montage incorrects.</td>
+            </tr>
+            <tr>
+                <td><strong>Électricité</strong></td>
+                <td>Arc électrique / surchauffe.</td>
+                <td>Connecteurs de marques différentes, sertissage défectueux, absence d’équipotentialité.</td>
+            </tr>
+            <tr>
+                <td><strong>Électricité</strong></td>
+                <td>Points chauds dans les modules.</td>
+                <td>Ombrages persistants, fissuration des cellules, contraintes mécaniques ou marche sur les panneaux.
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('infiltration')">Infiltrations en toiture</button>
+            <button class="btn" onclick="diagnostic('arc')">Arc électrique / échauffement</button>
+            <button class="btn" onclick="diagnostic('ombrage')">Ombrage persistant</button>
+            <button class="btn" onclick="diagnostic('sertissage')">Connecteurs mal sertis</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Systèmes :</strong> Choisir un système d’intégration complet sous Avis Technique valide.</li>
+            <li><strong>Pose :</strong> Respecter DTU, calepinage rigoureux, contrôle de charpente et câblage continu.
+            </li>
+            <li><strong>Électricité :</strong> Sertir les connecteurs sur table, assurer l’équipotentialité et installer
+                des parafoudres.</li>
+            <li><strong>Ventilation :</strong> Prévoir ventilation en sous-face pour limiter surchauffes.</li>
+            <li><strong>Maintenance :</strong> Nettoyage régulier, contrôle des câbles et connecteurs par personnel
+                qualifié.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Sertissage en toiture, absence de ventilation, ombrages persistants,
+                connecteurs incompatibles.</li>
+            <li class="good">✅ Essentiel : Respecter Avis Techniques, assurer la planéité et la ventilation, maintenir
+                régulièrement l’installation.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.13 "Installations photovoltaïques raccordées au réseau"
+        (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'infiltration': res = "👉 Défaut d’étanchéité : Vérifier abergements, rives et écran sous-toiture. Reprise de la pose nécessaire."; break;
+                case 'arc': res = "👉 Risque électrique : Arc dû à connecteurs défectueux ou incompatibles. Remplacer et contrôler le sertissage."; break;
+                case 'ombrage': res = "👉 Points chauds : Ombrages persistants sur modules. Revoir implantation et supprimer obstacles."; break;
+                case 'sertissage': res = "👉 Connectique : Sertissage mal réalisé en toiture. Utiliser outils adaptés sur table de travail."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres des revêtements de façades : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres des revêtements de façades</h1>
+        <p>Pathologies et diagnostic des revêtements céramiques et pierres naturelles</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les revêtements de façade en céramique ou pierre naturelle, utilisés à des fins esthétiques, peuvent
+            présenter des décollements dangereux (risque de chute de carreaux) et des altérations d’aspect (coulures,
+            salissures) révélant des défauts de traitement des points singuliers.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Décollements</strong></td>
+                <td>Mauvais choix mortier-colle, encollage insuffisant, absence double encollage, défaut de marouflage,
+                    temps ouvert dépassé, mortier grillé, absence protection en tête.</td>
+                <td>Perte d’adhérence, chute de carreaux, infiltrations.</td>
+            </tr>
+            <tr>
+                <td><strong>Fissurations / cisaillements</strong></td>
+                <td>Mouvements du support, éléments trop foncés entraînant dilatations excessives, voisinage zones
+                    claires/foncées.</td>
+                <td>Fissures, infiltrations d’eau.</td>
+            </tr>
+            <tr>
+                <td><strong>Défauts d’aspect</strong></td>
+                <td>Lixiviation (traces de calcite), développement de micro-organismes en zones humides.</td>
+                <td>Traces blanchâtres, salissures, altération esthétique.</td>
+            </tr>
+            <tr>
+                <td><strong>Nature pétrographique</strong></td>
+                <td>Pierres sujettes au gonflement et à la décohésion granulaire (marbres cristallins).</td>
+                <td>Déformation, diminution de résistance.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('decollement')">Décollements</button>
+            <button class="btn" onclick="diagnostic('fissure')">Fissurations / cisaillements</button>
+            <button class="btn" onclick="diagnostic('aspect')">Défauts d’aspect</button>
+            <button class="btn" onclick="diagnostic('pierre')">Nature pétrographique</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Vérifier la nature et l’état du support (cohésif, résistant, ouvert).</li>
+            <li>Respecter tolérances de planéité (5 mm sous règle de 2 m, 2 mm sous réglet de 20 cm).</li>
+            <li>Employer mortier-colle adapté (C2 S1/S2 façade) et respecter prescriptions fabricant.</li>
+            <li>Utiliser revêtements clairs (absorption solaire &lt; 0,7).</li>
+            <li>Respecter conditions atmosphériques (5–30 ℃, sans vent sec ni pluie).</li>
+            <li>Respecter prescriptions d’encollage (double encollage pour pierre).</li>
+            <li>Réaliser joints de fractionnement et désolidarisation requis.</li>
+            <li>Soigner protections des parties horizontales et angles sortants.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Mortier-colle inadapté, absence de double encollage, éléments trop foncés
+                favorisant cisaillements.</li>
+            <li class="good">✅ Essentiel : Respecter NF DTU 52-2, employer produits adaptés, protéger têtes de mur et
+                points singuliers.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.12 "Désordres des revêtements de façades" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'decollement': res = "👉 Désordre : Décollements (mortier-colle inadapté, encollage insuffisant, absence protection en tête)."; break;
+                case 'fissure': res = "👉 Désordre : Fissurations / cisaillements (mouvements du support, dilatations excessives)."; break;
+                case 'aspect': res = "👉 Désordre : Défauts d’aspect (lixiviation, traces de calcite, micro-organismes)."; break;
+                case 'pierre': res = "👉 Désordre : Nature pétrographique (pierres sujettes au gonflement et à la décohésion granulaire)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

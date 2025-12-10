@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien & Maintenance – PAC aérothermiques : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #16a085, #1abc9c);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #16a085;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #16a085;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #0e6655;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Pompe à chaleur aérothermique</h1>
+        <p>Entretien et maintenance des PAC air/air et air/eau domestiques &lt; 70 kW</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Les principaux désordres liés aux PAC sont :</p>
+        <ul>
+            <li>❌ Arrêt ou insuffisance du chauffage et de la production d’ECS.</li>
+            <li>❌ Dysfonctionnements dus à défauts de conception, mise en œuvre ou entretien.</li>
+            <li>❌ Perte de performance et réduction de la durée de vie sans maintenance régulière.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Usage et réglementation</h2>
+        <p>Depuis le décret n°2020-912 et l’arrêté du 24 juillet 2020, l’entretien des PAC est obligatoire (puissance 4
+            à 70 kW).
+            Il doit être confié à un professionnel qualifié (attestation de capacité obligatoire pour circuit
+            frigorifique).
+            L’entretien doit être prévu dès la conception (emplacement, accès, sécurité).</p>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ou la situation ?</p>
+            <button class="btn" onclick="diagnostic('usager')">Actions usager</button>
+            <button class="btn" onclick="diagnostic('pro')">Actions professionnel</button>
+            <button class="btn" onclick="diagnostic('reglement')">Obligations réglementaires</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Rôle de l’usager</h2>
+        <ul>
+            <li>Maintenir circulation d’air autour de l’unité extérieure.</li>
+            <li>Enlever givre accumulé.</li>
+            <li>Contrôler pression d’eau (PAC air/eau).</li>
+            <li>Nettoyer bouches d’insufflation (PAC air/air).</li>
+            <li>Changer ou nettoyer filtres d’air.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. Rôle du professionnel</h2>
+        <ul>
+            <li>Établir contrat de maintenance annuel.</li>
+            <li>Contrôler circuits électriques, frigorifiques, aérauliques et hydrauliques.</li>
+            <li>Vérifier fonctionnement du dégivrage et de l’ECS.</li>
+            <li>Remplacer pièces défectueuses.</li>
+            <li>Respecter Code de l’environnement (R543-79, R543-99).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>VI. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Usager :</strong> Nettoyage régulier, surveillance visuelle.</li>
+            <li><strong>Professionnel :</strong> Maintenance annuelle, contrôle étanchéité circuit frigorifique.</li>
+            <li><strong>Conception :</strong> Prévoir accès et sécurité dès l’installation.</li>
+            <li><strong>Normes :</strong> Respecter DTU 65.16 et recommandations AFPAC.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>VII. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Négliger entretien, ignorer filtres ou circuits frigorifiques.</li>
+            <li class="good">✅ Essentiel : Entretien annuel par professionnel qualifié, suivi régulier par usager.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Entretien & Maintenance – PAC aérothermiques
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'usager': res = "👉 Usager : nettoyer filtres, bouches, enlever givre, contrôler pression d’eau."; break;
+                case 'pro': res = "👉 Professionnel : maintenance annuelle, contrôle circuits, remplacement pièces."; break;
+                case 'reglement': res = "👉 Réglementation : décret 2020-912, entretien obligatoire PAC 4 à 70 kW."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

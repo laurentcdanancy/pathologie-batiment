@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Micro-organismes en façades : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Micro-organismes en façades</h1>
+        <p>Pathologies et diagnostic des salissures biologiques</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les salissures colorées (vertes, rouges, bleues, jaunes, grises ou noires) sur les façades sont dues à la
+            présence de micro-organismes.
+            Leur développement est favorisé par l’humidité et le ruissellement d’eau.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Types de micro-organismes</h2>
+        <table>
+            <tr>
+                <th>Type</th>
+                <th>Caractéristiques</th>
+                <th>Couleurs observées</th>
+            </tr>
+            <tr>
+                <td><strong>Bactéries</strong></td>
+                <td>Besoin d’eau liquide, parfois corrosives (sulfo-oxydantes).</td>
+                <td>Vert, noir</td>
+            </tr>
+            <tr>
+                <td><strong>Algues</strong></td>
+                <td>Sécrètent des acides organiques, s’insèrent dans les pores.</td>
+                <td>Vert, rouge, bleu, noir</td>
+            </tr>
+            <tr>
+                <td><strong>Champignons</strong></td>
+                <td>Sécrètent des acides organiques, attaquent le support.</td>
+                <td>Brun à noir</td>
+            </tr>
+            <tr>
+                <td><strong>Lichens</strong></td>
+                <td>Thalles pénétrant dans le support, sécrètent produits acides.</td>
+                <td>Jaune orangé à gris</td>
+            </tr>
+            <tr>
+                <td><strong>Mousses</strong></td>
+                <td>Milieux humides, produisent acides organiques.</td>
+                <td>Vert</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Facteurs de développement</h2>
+        <ul>
+            <li>Eau : vecteur principal de contamination et propagation.</li>
+            <li>Température : chaque espèce a une zone optimale, gel/sécheresse limitent la croissance.</li>
+            <li>pH : influence directe sur le développement.</li>
+            <li>Conditions nutritives : dépend de la présence d’éléments chimiques.</li>
+            <li>Exposition : orientation du bâtiment vis-à-vis pluie et vents dominants.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Gérer le ruissellement d’eau sur les façades (arêtes, points singuliers).</li>
+            <li>Éviter la stagnation d’eau par choix architectural (pentes, saillies, couvertines).</li>
+            <li>Analyser le contexte géographique (zones rurales, bord de mer) et utiliser des enduits avec fongicides
+                adaptés.</li>
+            <li>En cas de réfection : prévoir nettoyage ET décontamination préalable.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Stagnation d’eau, absence de traitement des points singuliers, microfissures
+                non réparées.</li>
+            <li class="good">✅ Essentiel : Choix architectural limitant zones sensibles, protection des surfaces
+                horizontales par couvertines.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.04 "Micro-organismes en façades" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'bacterie': res = "👉 Micro-organisme : Bactéries (salissures vertes ou noires, parfois corrosives)."; break;
+                case 'algue': res = "👉 Micro-organisme : Algues (salissures vertes, rouges, bleues ou noires)."; break;
+                case 'champignon': res = "👉 Micro-organisme : Champignons (salissures brunes à noires, attaque chimique du support)."; break;
+                case 'lichen': res = "👉 Micro-organisme : Lichens (salissures jaunes orangées à grises, pénétration dans le support)."; break;
+                case 'mousse': res = "👉 Micro-organisme : Mousses (milieux humides, salissures vertes)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

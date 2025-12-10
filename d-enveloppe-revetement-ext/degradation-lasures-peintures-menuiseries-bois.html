@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dégradation des lasures et peintures sur menuiseries extérieures en bois : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Dégradation des lasures et peintures sur menuiseries extérieures en bois</h1>
+        <p>Pathologies et diagnostic des revêtements bois extérieurs</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les désordres affectant peintures et lasures sur menuiseries bois se manifestent par cloquages, écaillages,
+            tachages, ramollissements et déformations du film.
+            Ils sont liés aux conditions d’application, à l’humidité du support et à la nature du bois.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Cloquage</strong></td>
+                <td>Application trop généreuse, support humide ou bois grisaillé non poncé.</td>
+                <td>Formation de bulles, perte d’adhérence.</td>
+            </tr>
+            <tr>
+                <td><strong>Écaillage</strong></td>
+                <td>Anciennes peintures rigides, absence de dilution de la première couche, bois exotiques ou chêne.
+                </td>
+                <td>Décollement généralisé, défaut esthétique.</td>
+            </tr>
+            <tr>
+                <td><strong>Tachage / ramollissement</strong></td>
+                <td>Décapage alcalin, absorption d’alcalis, liants alkydes sensibles à hydrolyse/saponification.</td>
+                <td>Taches brunâtres, dégradation du liant.</td>
+            </tr>
+            <tr>
+                <td><strong>Rebouchages</strong></td>
+                <td>Variations dimensionnelles du bois, gerces non traitées.</td>
+                <td>Défauts visibles, fissurations persistantes.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('cloque')">Cloquage</button>
+            <button class="btn" onclick="diagnostic('ecaillage')">Écaillage</button>
+            <button class="btn" onclick="diagnostic('tachage')">Tachage / ramollissement</button>
+            <button class="btn" onclick="diagnostic('rebouchage')">Rebouchages</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Adapter le choix du produit à l’essence de bois (éviter lasures sur bois feuillus durs).</li>
+            <li>Réaliser travaux sur bois secs (humidité &lt; 18 % pour bois massifs, &lt; 12 % pour panneaux).</li>
+            <li>Préparer correctement les bois exposés (ponçage, dégraissage, élimination lignine dégradée).</li>
+            <li>Privilégier teintes claires pour meilleure longévité.</li>
+            <li>Respecter DTU 59.1 : impression, couche intermédiaire, finition, avec dilution correcte et ponçage entre
+                couches.</li>
+            <li>Concevoir assemblages évitant pièges à eau.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Application sur bois humide, absence de préparation, teintes foncées sensibles
+                aux échauffements.</li>
+            <li class="good">✅ Essentiel : Respecter DTU 59.1, adapter produits au bois, appliquer en conditions
+                climatiques favorables.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.10 "Dégradation des lasures et peintures sur menuiseries
+        extérieures en bois" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'cloque': res = "👉 Désordre : Cloquage (application trop généreuse, support humide ou bois grisaillé)."; break;
+                case 'ecaillage': res = "👉 Désordre : Écaillage (anciennes peintures rigides, absence de dilution, bois exotiques)."; break;
+                case 'tachage': res = "👉 Désordre : Tachage / ramollissement (décapage alcalin, liants alkydes sensibles)."; break;
+                case 'rebouchage': res = "👉 Désordre : Rebouchages (variations dimensionnelles du bois, gerces non traitées)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

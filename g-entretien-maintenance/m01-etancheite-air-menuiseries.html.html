@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menuiserie – Défauts d’étanchéité à l’air : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8e44ad, #9b59b6);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #8e44ad;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #8e44ad;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #6c3483;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Défauts d’étanchéité à l’air</h1>
+        <p>Menuiserie : Infiltrations, exfiltrations et impacts</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Les circulations d’air parasites provoquent :</p>
+        <ul>
+            <li>❌ Salissures sur finitions intérieures (plinthes, moquettes).</li>
+            <li>❌ Dégradation de la qualité de l’air intérieur.</li>
+            <li>❌ Inconfort thermique et acoustique.</li>
+            <li>❌ Baisse des performances énergétiques du bâtiment.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Infiltrations</strong></td>
+                <td>Entrée d’air extérieur pollué.</td>
+                <td>Discontinuités des doublages, pots électriques, joints mal réalisés.</td>
+            </tr>
+            <tr>
+                <td><strong>Exfiltrations</strong></td>
+                <td>Sortie d’air intérieur humide.</td>
+                <td>Raccords de VMC non étanches, condensation dans les gaines.</td>
+            </tr>
+            <tr>
+                <td><strong>Menuiseries</strong></td>
+                <td>Passages d’air par fenêtres/portes.</td>
+                <td>Classement AEV insuffisant, liaison dormant/gros œuvre mal traitée.</td>
+            </tr>
+            <tr>
+                <td><strong>Volets roulants</strong></td>
+                <td>Fuites au niveau des coffres.</td>
+                <td>Calfeutrement insuffisant, défaut de conception.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('infiltration')">Salissures / air froid entrant</button>
+            <button class="btn" onclick="diagnostic('exfiltration')">Condensation / humidité sortante</button>
+            <button class="btn" onclick="diagnostic('menuiserie')">Passages d’air sur menuiserie</button>
+            <button class="btn" onclick="diagnostic('volet')">Fuites au coffre de volet</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Plans détaillés :</strong> Prévoir tolérances et réservations avant travaux.</li>
+            <li><strong>Contrôles :</strong> Autocontrôle par corps d’état et vérification maîtrise d’œuvre.</li>
+            <li><strong>Menuiseries :</strong> Choisir classement AEV A*4 certifié CSTB.</li>
+            <li><strong>Calfeutrement :</strong> Soigner coffres de volets, fourreaux électriques, doublages.</li>
+            <li><strong>Membranes :</strong> Assurer continuité des pare/freins-vapeur.</li>
+            <li><strong>Contrôles intermédiaires :</strong> Test d’étanchéité dès le clos et couvert, avant finitions.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Oublier les interfaces, poser menuiseries sans joints, obturer les entrées
+                d’air.</li>
+            <li class="good">✅ Essentiel : Contrôler l’étanchéité dès le clos et couvert, respecter DTU et Avis
+                Techniques.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Menuiserie – Défauts d’étanchéité à l’air
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'infiltration':
+                    res = "👉 Infiltration : vérifier doublages, pots électriques et joints. Reprendre calfeutrement.";
+                    break;
+                case 'exfiltration':
+                    res = "👉 Exfiltration : condensation dans gaines. Vérifier étanchéité conduits VMC.";
+                    break;
+                case 'menuiserie':
+                    res = "👉 Menuiserie : classement AEV insuffisant ou liaison mal traitée. Prévoir joints adaptés.";
+                    break;
+                case 'volet':
+                    res = "👉 Volet roulant : coffre mal calfeutré. Reprendre étanchéité selon guide RAGE.";
+                    break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chauffage par le sol à eau chaude : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Chauffage par le sol à eau chaude</h1>
+        <p>Pathologies et diagnostic des planchers chauffants</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Le chauffage par le sol à eau chaude doit être intégré dès la conception pour éviter fissurations, fuites et
+            désordres thermiques.
+            La coordination entre maçon, chauffagiste et carreleur est essentielle pour garantir la qualité du complexe
+            plancher chauffant.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Réservation insuffisante/excessive</strong></td>
+                <td>Mauvaise coordination entre corps d’état.</td>
+                <td>Rattrapages, épaisseurs non conformes.</td>
+            </tr>
+            <tr>
+                <td><strong>Pendage du support</strong></td>
+                <td>Support réglé en pente.</td>
+                <td>Épaisseur irrégulière, fissures.</td>
+            </tr>
+            <tr>
+                <td><strong>Irrégularité du support</strong></td>
+                <td>Plots de colle, ciment, planéité insuffisante.</td>
+                <td>Instabilité isolant, fissuration.</td>
+            </tr>
+            <tr>
+                <td><strong>Fixation des tubes</strong></td>
+                <td>Tubes mal fixés, flottants.</td>
+                <td>Fissuration couche d’enrobage.</td>
+            </tr>
+            <tr>
+                <td><strong>Isolant mal posé</strong></td>
+                <td>Panneaux non jointifs, joints ouverts.</td>
+                <td>Fissures au droit des zones faibles.</td>
+            </tr>
+            <tr>
+                <td><strong>Gel des tubes</strong></td>
+                <td>Litiges en cours de chantier.</td>
+                <td>Désordres graves sur réseau.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('reservation')">Réservation insuffisante/excessive</button>
+            <button class="btn" onclick="diagnostic('pendage')">Pendage du support</button>
+            <button class="btn" onclick="diagnostic('irreg')">Irrégularité du support</button>
+            <button class="btn" onclick="diagnostic('tubes')">Fixation des tubes</button>
+            <button class="btn" onclick="diagnostic('isolant')">Isolant mal posé</button>
+            <button class="btn" onclick="diagnostic('gel')">Gel des tubes</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Employer isolants conformes DTU 65.14 et DTU 52.10.</li>
+            <li>Température fluide &lt; 50 ℃ et surface &lt; 28 ℃.</li>
+            <li>Respecter épaisseurs minimales d’enrobage.</li>
+            <li>Prévoir joints de fractionnement et périphériques.</li>
+            <li>Réaliser mise en chauffe progressive avant carrelage.</li>
+            <li>Respecter délais de séchage et contrôler humidité résiduelle.</li>
+            <li>Informer maître d’ouvrage : ne pas percer le plancher, prévoir contrat de maintenance.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Réservations mal coordonnées, isolant instable, tubes mal fixés, épaisseurs
+                insuffisantes.</li>
+            <li class="good">✅ Essentiel : Intégrer dès conception, respecter DTU, assurer coordination et maintenance
+                régulière.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.04 "Chauffage par le sol à eau chaude" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'reservation': res = "👉 Réservation insuffisante/excessive : mauvaise coordination, épaisseurs non conformes."; break;
+                case 'pendage': res = "👉 Pendage du support : plancher réglé en pente, épaisseur irrégulière."; break;
+                case 'irreg': res = "👉 Irrégularité du support : plots de colle, planéité insuffisante, instabilité isolant."; break;
+                case 'tubes': res = "👉 Fixation des tubes : tubes flottants, fissuration couche d’enrobage."; break;
+                case 'isolant': res = "👉 Isolant mal posé : panneaux non jointifs, risque de fissures."; break;
+                case 'gel': res = "👉 Gel des tubes : litiges graves en cours de chantier."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien & Maintenance – Habitat collectif : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #d35400, #e67e22);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #d35400;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #d35400;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #a84300;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Entretien & Maintenance – Habitat collectif</h1>
+        <p>Prévenir les désordres par un suivi régulier et coordonné</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Sans entretien régulier, un immeuble collectif présente rapidement :</p>
+        <ul>
+            <li>❌ Dégradations des parties communes (peintures, sols, escaliers).</li>
+            <li>❌ Humidité et infiltrations dans caves, façades et toitures.</li>
+            <li>❌ Dysfonctionnements des équipements collectifs (ascenseurs, chaufferie, VMC).</li>
+            <li>❌ Risques de sécurité pour les occupants (électricité, menuiseries, garde-corps).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Domaine</th>
+                <th>Problème</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Façades</strong></td>
+                <td>Salissures, fissures</td>
+                <td>Absence de ravalement périodique, infiltration par joints dégradés</td>
+            </tr>
+            <tr>
+                <td><strong>Toitures</strong></td>
+                <td>Infiltrations</td>
+                <td>Absence de contrôle des couvertures, évacuations bouchées</td>
+            </tr>
+            <tr>
+                <td><strong>Plomberie collective</strong></td>
+                <td>Fuites</td>
+                <td>Vieillissement des colonnes montantes, absence de maintenance préventive</td>
+            </tr>
+            <tr>
+                <td><strong>Équipements collectifs</strong></td>
+                <td>Pannes</td>
+                <td>Absence d’entretien annuel (ascenseur, chaufferie, VMC)</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('facade')">Façade fissurée / salie</button>
+            <button class="btn" onclick="diagnostic('toiture')">Infiltration toiture</button>
+            <button class="btn" onclick="diagnostic('plomberie')">Fuite plomberie collective</button>
+            <button class="btn" onclick="diagnostic('equipement')">Panne équipement collectif</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Façades :</strong> Ravalement tous les 10 ans, contrôle des joints et menuiseries.</li>
+            <li><strong>Toitures :</strong> Vérification annuelle des couvertures et évacuations.</li>
+            <li><strong>Plomberie :</strong> Contrôle des colonnes montantes, remplacement préventif des joints.</li>
+            <li><strong>Équipements :</strong> Entretien annuel ascenseur, chaufferie, VMC collective.</li>
+            <li><strong>Organisation :</strong> Carnet d’entretien collectif, suivi par syndic et entreprises
+                spécialisées.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Négliger l’entretien collectif, attendre la panne ou l’infiltration.</li>
+            <li class="good">✅ Essentiel : Planifier un entretien régulier, consigner les interventions, respecter DTU
+                et obligations légales.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Entretien & Maintenance – Habitat collectif
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'facade': res = "👉 Façade : prévoir ravalement périodique et contrôle des joints."; break;
+                case 'toiture': res = "👉 Toiture : vérifier couvertures et évacuations chaque année."; break;
+                case 'plomberie': res = "👉 Plomberie collective : contrôler colonnes montantes et joints."; break;
+                case 'equipement': res = "👉 Équipements collectifs : entretien annuel ascenseur, chaufferie, VMC."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

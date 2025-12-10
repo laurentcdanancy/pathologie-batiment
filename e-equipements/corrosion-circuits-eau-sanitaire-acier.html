@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Corrosion des circuits d’eau sanitaire en acier : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Corrosion des circuits d’eau sanitaire en acier</h1>
+        <p>Pathologies et diagnostic des réseaux galvanisés</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>L’acier galvanisé est utilisé depuis longtemps pour les distributions d’eau sanitaire.
+            Cependant, il peut subir des phénomènes de corrosion entraînant pollution de l’eau (eau rouge, dissolution
+            de zinc/fer) et perforations rapides.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de corrosion</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Corrosion par oxygène dissous</strong></td>
+                <td>Piqûres avec dépôts Fe(OH)2 et Fe(OH)3.</td>
+                <td>Pustules de corrosion, perforations.</td>
+            </tr>
+            <tr>
+                <td><strong>Corrosion galvanique</strong></td>
+                <td>Présence de métaux différents en contact dans l’eau.</td>
+                <td>Dissolution de l’anode, fuites.</td>
+            </tr>
+            <tr>
+                <td><strong>Aération différentielle</strong></td>
+                <td>Différence d’oxygénation entre zones d’un même métal.</td>
+                <td>Corrosion localisée.</td>
+            </tr>
+            <tr>
+                <td><strong>Micro-organismes</strong></td>
+                <td>Stagnation prolongée de l’eau, bactéries sulfato-réductrices.</td>
+                <td>Corrosions spectaculaires, perforations rapides.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel type de corrosion est constaté ?</p>
+            <button class="btn" onclick="diagnostic('oxygene')">Oxygène dissous</button>
+            <button class="btn" onclick="diagnostic('galvanique')">Galvanique</button>
+            <button class="btn" onclick="diagnostic('aeration')">Aération différentielle</button>
+            <button class="btn" onclick="diagnostic('microbio')">Micro-organismes</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Utiliser des tubes conformes aux normes NF et vérifier affichage régulier.</li>
+            <li>Ne jamais associer métaux différents (éviter couples galvaniques).</li>
+            <li>Limiter température de l’eau chaude (&lt; 60 ℃, idéalement 53 ℃ au début).</li>
+            <li>Positionner purgeurs pour évacuer gaz dissous.</li>
+            <li>Soigner filetage et étanchéité des raccords vissés.</li>
+            <li>Appliquer traitement filmogène de l’eau avec suivi et entretien régulier.</li>
+            <li>Éviter stagnation prolongée de l’eau pour limiter développement bactérien.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Tubes de mauvaise qualité, métaux différents, stagnation prolongée de l’eau.
+            </li>
+            <li class="good">✅ Essentiel : Employer tubes certifiés, respecter DTU 60.1, entretenir régulièrement et
+                contrôler qualité de l’eau.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.02 "Corrosion des circuits d’eau sanitaire en acier" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'oxygene': res = "👉 Corrosion par oxygène dissous : piqûres, pustules, dépôts Fe(OH)2 et Fe(OH)3."; break;
+                case 'galvanique': res = "👉 Corrosion galvanique : métaux différents en contact, dissolution de l’anode."; break;
+                case 'aeration': res = "👉 Corrosion par aération différentielle : zones d’oxygénation différentes, corrosion localisée."; break;
+                case 'microbio': res = "👉 Corrosion par micro-organismes : stagnation prolongée, bactéries sulfato-réductrices."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

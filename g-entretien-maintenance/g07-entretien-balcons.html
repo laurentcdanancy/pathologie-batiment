@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien & Maintenance – Balcons : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7f8c8d, #95a5a6);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #7f8c8d;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #7f8c8d;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #5d6d6f;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Entretien & Maintenance – Balcons</h1>
+        <p>Prévenir les infiltrations et garantir la sécurité des ouvrages</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Sans entretien régulier, les balcons présentent rapidement :</p>
+        <ul>
+            <li>❌ Infiltrations d’eau par défaut d’étanchéité.</li>
+            <li>❌ Corrosion des armatures et garde-corps.</li>
+            <li>❌ Fissurations du béton ou des revêtements.</li>
+            <li>❌ Risques de sécurité pour les occupants.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Domaine</th>
+                <th>Problème</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité</strong></td>
+                <td>Infiltrations</td>
+                <td>Absence de protection, joints dégradés, pente insuffisante</td>
+            </tr>
+            <tr>
+                <td><strong>Béton</strong></td>
+                <td>Fissures</td>
+                <td>Vieillissement, cycles gel/dégel, absence de traitement</td>
+            </tr>
+            <tr>
+                <td><strong>Armatures</strong></td>
+                <td>Corrosion</td>
+                <td>Infiltration d’eau, absence de couverture suffisante</td>
+            </tr>
+            <tr>
+                <td><strong>Garde-corps</strong></td>
+                <td>Dégradations</td>
+                <td>Corrosion, fixation défaillante, absence d’entretien</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('etancheite')">Infiltrations d’eau</button>
+            <button class="btn" onclick="diagnostic('beton')">Fissures béton</button>
+            <button class="btn" onclick="diagnostic('armature')">Corrosion armatures</button>
+            <button class="btn" onclick="diagnostic('gardecorps')">Dégradation garde-corps</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Étanchéité :</strong> Vérifier pentes, joints et revêtements, reprendre périodiquement.</li>
+            <li><strong>Béton :</strong> Contrôler fissures, appliquer traitement anti-carbonatation.</li>
+            <li><strong>Armatures :</strong> Protéger contre corrosion, réparer zones dégradées.</li>
+            <li><strong>Garde-corps :</strong> Vérifier fixations, repeindre ou remplacer si nécessaire.</li>
+            <li><strong>Organisation :</strong> Carnet d’entretien spécifique aux balcons, inspections régulières.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Négliger fissures, corrosion ou infiltrations.</li>
+            <li class="good">✅ Essentiel : Inspection régulière, reprise étanchéité, contrôle sécurité des garde-corps.
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Entretien & Maintenance – Balcons
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'etancheite': res = "👉 Étanchéité : vérifier pentes, joints et revêtements, reprendre périodiquement."; break;
+                case 'beton': res = "👉 Béton : contrôler fissures, appliquer traitement anti-carbonatation."; break;
+                case 'armature': res = "👉 Armatures : protéger contre corrosion, réparer zones dégradées."; break;
+                case 'gardecorps': res = "👉 Garde-corps : vérifier fixations, repeindre ou remplacer si nécessaire."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

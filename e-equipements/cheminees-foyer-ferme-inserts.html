@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cheminées à foyer fermé et inserts : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #e67e22);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #e67e22;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Cheminées à foyer fermé et inserts</h1>
+        <p>Pathologies et diagnostic des foyers fermés et inserts bois</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les inserts et foyers fermés, proches des cheminées à feu ouvert par leur aspect, génèrent des températures
+            de gaz brûlés très élevées.
+            Mal conçus ou mal installés, ils peuvent provoquer échauffements dangereux, carbonisation de matériaux
+            combustibles et incendies coûteux.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Matériaux inflammables</strong></td>
+                <td>Présence de bois, parements décoratifs, habillage combustible trop proche du conduit.</td>
+                <td>Carbonisation, incendie.</td>
+            </tr>
+            <tr>
+                <td><strong>Pièges à calories</strong></td>
+                <td>Mauvaise conception de la hotte ou du conduit, ventilation insuffisante.</td>
+                <td>Surchauffe &gt; 110 ℃, auto-inflammation possible.</td>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité défectueuse</strong></td>
+                <td>Déboîtement conduit de raccordement/fumée.</td>
+                <td>Fuites de fumées, risques d’incendie.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('materiaux')">Matériaux inflammables</button>
+            <button class="btn" onclick="diagnostic('calories')">Pièges à calories</button>
+            <button class="btn" onclick="diagnostic('etancheite')">Étanchéité défectueuse</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Employer inserts conformes aux normes (EN 13229, marquage CE).</li>
+            <li>Concevoir hottes ventilées selon NF DTU 24.2, éviter pièges à calories.</li>
+            <li>Respecter distances de sécurité et isoler matériaux combustibles.</li>
+            <li>Vérifier dimensionnement et compatibilité des conduits de fumée (EN 13384-1).</li>
+            <li>Réaliser diagnostic complet du conduit existant (étanchéité, vacuité, isolation).</li>
+            <li>Assurer étanchéité parfaite des raccordements et permettre ramonage.</li>
+            <li>Entretenir régulièrement : décendrage, nettoyage grilles, ramonage biannuel.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Matériaux combustibles proches, hottes mal ventilées, conduits défectueux.
+            </li>
+            <li class="good">✅ Essentiel : Respecter DTU 24.1/24.2, normes européennes, assurer ventilation et entretien
+                régulier.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.06 "Cheminées à foyer fermé et inserts" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'materiaux': res = "👉 Matériaux inflammables : bois ou habillage trop proche du conduit, risque d’incendie."; break;
+                case 'calories': res = "👉 Pièges à calories : mauvaise conception hotte/conduit, surchauffe &gt; 110 ℃."; break;
+                case 'etancheite': res = "👉 Étanchéité défectueuse : déboîtement conduit, fuites de fumées, incendie."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

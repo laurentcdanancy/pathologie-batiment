@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres des enduits monocouches : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres des enduits monocouches</h1>
+        <p>Pathologies et diagnostic des revêtements extérieurs</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les enduits monocouches à base de liants hydrauliques (DTU 26.1) assurent l’imperméabilisation des
+            maçonneries extérieures.
+            Ils sont appliqués en une ou deux passes « frais sur frais ».</p>
+        <p>La plupart des désordres concernent l’aspect (nuançage, spectres, faïençage, salissures) mais certains
+            affectent la durabilité (fissuration, décollement, brûlage, cisaillement).</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Nuançage</strong></td>
+                <td>Dosage irrégulier, malaxage, reprises, talochage non uniforme.</td>
+                <td>Variation de couleur, aspect hétérogène.</td>
+            </tr>
+            <tr>
+                <td><strong>Spectres</strong></td>
+                <td>Différentiel de prise entre joints et surface courante.</td>
+                <td>Traces visibles surtout à l’humidité.</td>
+            </tr>
+            <tr>
+                <td><strong>Faïençage</strong></td>
+                <td>Microfissuration en résille, finitions talochées sensibles.</td>
+                <td>Aspect inesthétique, fragilisation.</td>
+            </tr>
+            <tr>
+                <td><strong>Fissuration</strong></td>
+                <td>Comportement du support, retrait lié aux conditions d’application.</td>
+                <td>Altération de l’imperméabilité.</td>
+            </tr>
+            <tr>
+                <td><strong>Décollement</strong></td>
+                <td>Support mal préparé (poussiéreux, trop lisse, humide, absence gobetis).</td>
+                <td>Perte d’adhérence, chute d’enduit.</td>
+            </tr>
+            <tr>
+                <td><strong>Brûlage</strong></td>
+                <td>Dessiccation prématurée (support absorbant, conditions chaudes/ventées).</td>
+                <td>Enduit fragilisé, fissures.</td>
+            </tr>
+            <tr>
+                <td><strong>Cisaillement</strong></td>
+                <td>Support faible (béton cellulaire), enduit inadapté.</td>
+                <td>Rupture mécanique.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('nuancage')">Nuançage</button>
+            <button class="btn" onclick="diagnostic('spectre')">Spectres</button>
+            <button class="btn" onclick="diagnostic('fissure')">Fissuration</button>
+            <button class="btn" onclick="diagnostic('decollement')">Décollement</button>
+            <button class="btn" onclick="diagnostic('faiencage')">Faïençage</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Bien préparer le support : rugueux, propre, humidifié, avec couche d’accrochage si nécessaire.</li>
+            <li>Respecter dosage en eau, temps de malaxage et conditions homogènes sur une façade.</li>
+            <li>Appliquer en deux passes, épaisseur ≥ 10 mm.</li>
+            <li>Protéger têtes de murs et appuis par débords avec goutte d’eau.</li>
+            <li>Incorporer des armatures aux jonctions de matériaux différents et planelles de planchers.</li>
+            <li>Éviter application en conditions défavorables (gel, supports chauds, vent sec, pluie, forte humidité).
+            </li>
+            <li>Protéger par bâchage après application en cas de météo défavorable.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Support mal préparé, absence de gobetis, conditions climatiques défavorables.
+            </li>
+            <li class="good">✅ Essentiel : Choisir l’enduit adapté au support, respecter DTU 26.1 et conditions
+                d’application.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.03 "Désordres des enduits monocouches" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'nuancage': res = "👉 Désordre : Nuançage (variations de couleur dues au dosage ou talochage)."; break;
+                case 'spectre': res = "👉 Désordre : Spectres (différentiel de prise entre joints et surface courante)."; break;
+                case 'fissure': res = "👉 Désordre : Fissuration (support ou retrait lié aux conditions d’application)."; break;
+                case 'decollement': res = "👉 Désordre : Décollement (support mal préparé, absence de gobetis)."; break;
+                case 'faiencage': res = "👉 Désordre : Faïençage (microfissuration en résille, finitions talochées sensibles)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

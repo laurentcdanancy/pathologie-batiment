@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Douches carrelées à l’italienne : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #c0392b;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #c0392b;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #96281b;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Douches carrelées à l’italienne</h1>
+        <p>Aménagements intérieurs : Dégradations liées à l’eau et défauts d’étanchéité</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les douches carrelées à l’italienne sont particulièrement sensibles aux infiltrations :</p>
+        <ul>
+            <li>❌ Humidité traversant les cloisons.</li>
+            <li>❌ Dégradations des revêtements voisins (peinture, papier peint).</li>
+            <li>❌ Ruine progressive du support si absence d’étanchéité.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Absence de SPEC ou SEL.</td>
+                <td>Support non protégé, matériaux sensibles à l’eau.</td>
+            </tr>
+            <tr>
+                <td><strong>Joints</strong></td>
+                <td>Défaut d’étanchéité en angles et périphérie.</td>
+                <td>Absence de double joint, largeur insuffisante.</td>
+            </tr>
+            <tr>
+                <td><strong>Siphon de sol</strong></td>
+                <td>Fuites au niveau de l’évacuation.</td>
+                <td>Étanchéité non réalisée ou mal posée.</td>
+            </tr>
+            <tr>
+                <td><strong>Coordination</strong></td>
+                <td>Protections à l’eau mal assurées.</td>
+                <td>Manque de coordination entre carreleur, plombier et étancheur.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support non protégé</button>
+            <button class="btn" onclick="diagnostic('joints')">Joints fissurés / absents</button>
+            <button class="btn" onclick="diagnostic('siphon')">Fuites siphon de sol</button>
+            <button class="btn" onclick="diagnostic('coordination')">Manque de coordination</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Supports :</strong> Employer SPEC ou SEL selon DTU 52.2 et règles professionnelles.</li>
+            <li><strong>Joints :</strong> Réaliser double joint (plombier + carreleur), élargir joints en angles
+                rentrants.</li>
+            <li><strong>Siphon :</strong> Étanchéité indispensable pour douches à l’italienne, réalisée par
+                professionnel qualifié.</li>
+            <li><strong>Coordination :</strong> Carreleur, plombier et étancheur doivent travailler ensemble pour
+                garantir la protection.</li>
+            <li><strong>Ventilation :</strong> Prévoir ventilation efficace des pièces humides.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Omettre SPEC/SEL, négliger les joints, poser siphon sans étanchéité.</li>
+            <li class="good">✅ Essentiel : Protéger les supports, réaliser double joint, assurer coordination et
+                qualification des intervenants.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.03 "Dégradations douches carrelées à l’italienne" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support non protégé : prévoir SPEC ou SEL selon DTU 52.2."; break;
+                case 'joints': res = "👉 Joints défaillants : réaliser double joint et élargir en angles."; break;
+                case 'siphon': res = "👉 Siphon de sol : étanchéité indispensable par professionnel qualifié."; break;
+                case 'coordination': res = "👉 Coordination insuffisante : carreleur, plombier et étancheur doivent travailler ensemble."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

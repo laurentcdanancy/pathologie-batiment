@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Infiltrations d’eau par seuil de porte-fenêtre : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Infiltrations d’eau par seuil de porte-fenêtre</h1>
+        <p>Pathologies et diagnostic des liaisons menuiserie / maçonnerie</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les seuils de portes-fenêtres présentent un risque élevé d’infiltrations, touchant les pièces attenantes et
+            parfois l’étage inférieur.</p>
+        <p>Ces désordres représentent environ 3 % de la sinistralité totale. Les dommages vont de simples flaques d’eau
+            à la dégradation des cloisons et embellissements.</p>
+        <p>Ils surviennent souvent par vent fort (effet ascendant) ou par évacuation insuffisante des eaux de
+            balcon/terrasse.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Exemples</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Défaut d’étanchéité rejingot / appui</strong></td>
+                <td>Hauteur insuffisante (&lt;25 mm), pente &lt;10 %, absence de cordon ou calfeutrement mal réalisé.
+                </td>
+                <td>Passage d’eau par interstices, surtout dans les angles.</td>
+            </tr>
+            <tr>
+                <td><strong>Défauts de menuiserie</strong></td>
+                <td>Drains colmatés, retrait des ouvrants, absence de larmier, appui trop exposé (ITE).</td>
+                <td>Stagnation d’eau, infiltration par joints défaillants.</td>
+            </tr>
+            <tr>
+                <td><strong>Défauts de maçonnerie</strong></td>
+                <td>Liaison incorrecte huisserie/tableau, absence de rejingot, pente insuffisante du seuil béton.</td>
+                <td>Infiltration directe au niveau du seuil.</td>
+            </tr>
+            <tr>
+                <td><strong>Défauts conceptuels</strong></td>
+                <td>Continuité du plancher, absence de garde à l’eau, pente d’écoulement réduite.</td>
+                <td>Rétention d’eau, aggravation en réhabilitation.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le problème constaté ?</p>
+            <button class="btn" onclick="diagnostic('rejingot')">Défaut rejingot / appui</button>
+            <button class="btn" onclick="diagnostic('menuiserie')">Défaut menuiserie</button>
+            <button class="btn" onclick="diagnostic('maconnerie')">Défaut maçonnerie</button>
+            <button class="btn" onclick="diagnostic('concept')">Défaut conceptuel</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Adapter le type et la classe des menuiseries selon NF DTU 36.5.</li>
+            <li>Prévoir tous les détails d’étanchéité et d’écoulement dès la conception.</li>
+            <li>Soigner la réalisation et la coordination entre corps d’état.</li>
+            <li>Entretenir régulièrement drains et calfeutrements.</li>
+            <li>Respecter l’accessibilité PMR : seuil &lt; 2 cm, solutions constructives adaptées.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Absence de rejingot, pente insuffisante, joints mal réalisés, seuil posé sur
+                cales plastiques.</li>
+            <li class="good">✅ Essentiel : Bien concevoir la liaison menuiserie/maçonnerie, assurer étanchéité et
+                accessibilité, coordonner les corps d’état.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.02 "Infiltrations d’eau par seuil de porte-fenêtre" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'rejingot': res = "👉 Cause : Défaut d’étanchéité rejingot / appui (hauteur, pente, cordon)."; break;
+                case 'menuiserie': res = "👉 Cause : Défaut de la menuiserie (drains colmatés, joints défaillants, absence de larmier)."; break;
+                case 'maconnerie': res = "👉 Cause : Défaut de maçonnerie (liaison incorrecte, absence de rejingot, pente insuffisante)."; break;
+                case 'concept': res = "👉 Cause : Défaut conceptuel (continuité plancher, absence garde à l’eau, pente réduite)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Infiltrations Toiture en Milieu Tropical (Outre-Mer)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Infiltrations en Milieu Tropical (Outre-Mer)</h1>
+        <p>Spécificités Cycloniques, Corrosion et Siphonnage</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>En zone tropicale (DROM), les couvertures sont soumises à des vents cycloniques et des pluies violentes.
+            L'eau, poussée par le vent, remonte les pentes (siphonnage) et s'infiltre par le moindre interstice.</p>
+        <p><strong>Matériaux dominants :</strong> Bacs acier ou aluminium (nervurés ou ondulés). Les petits éléments
+            (tuiles) sont déconseillés à cause du risque d'envol.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes d'Infiltrations Tropicales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Détails techniques</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Points Singuliers</strong></td>
+                <td>Faîtières, noues, solins et traversées mal étanchés.</td>
+                <td>Entrée d'eau massive lors des fortes pluies.</td>
+            </tr>
+            <tr>
+                <td><strong>Siphonnage (Recouvrement)</strong></td>
+                <td>Absence de joints auto-adhésifs entre deux tôles.</td>
+                <td>L'eau remonte "à l'envers" entre les tôles sous l'effet du vent (surtout tôle ondulée).</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut de Fixation</strong></td>
+                <td>Absence de cales d'onde ("pontets"), sur-serrage (écrasement rondelle) ou sous-serrage.</td>
+                <td>La tôle s'élargit ou se déforme, l'eau pénètre par le trou de fixation.</td>
+            </tr>
+            <tr>
+                <td><strong>Corrosion Galopante</strong></td>
+                <td>Bord de mer (salin), découpe à la disqueuse (brûlure de la galvanisation) ou électrolyse (contact
+                    Alu/Acier).</td>
+                <td>Percement rapide de la toiture.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le problème constaté ?</p>
+            <button class="btn" onclick="diagnostic('siphon')">Fuite au milieu du toit (Recouvrement)</button>
+            <button class="btn" onclick="diagnostic('rouille')">Traces de rouille sur les coupes</button>
+            <button class="btn" onclick="diagnostic('fixation')">Rondelle écrasée ou Tôle déformée</button>
+            <button class="btn" onclick="diagnostic('pente')">Toit très plat (< 15%)</button>
+                    <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques Tropicales</h2>
+
+        <h3>1. Fixations & Pontets</h3>
+        <ul>
+            <li>Utiliser impérativement des <strong>pontets (cales d'onde)</strong> sous la fixation pour éviter
+                d'écraser la nervure.</li>
+            <li>Serrage modéré : La rondelle doit être comprimée mais pas écrasée (sinon elle craquelle et fuit).</li>
+            <li>Resserrage des tirefonds tous les 2 ans (vibrations dues au vent).</li>
+        </ul>
+
+        <h3>2. Recouvrements & Étanchéité</h3>
+        <ul>
+            <li><strong>Joints obligatoires :</strong> Bande auto-adhésive (mastic) entre les tôles aux recouvrements
+                (longitudinal et transversal) pour bloquer le siphonnage.</li>
+            <li><strong>Recouvrement :</strong> Augmenter la longueur de recouvrement si la pente est faible (mini 20-30
+                cm).</li>
+        </ul>
+
+        <h3>3. Pentes minimales</h3>
+        <p>Éviter les pentes minimales extrêmes. Recommandé :</p>
+        <ul>
+            <li>Tôle nervurée : > 15%</li>
+            <li>Tôle ondulée : > 25% (voire 30% en zone exposée).</li>
+        </ul>
+
+        <h3>4. Lutte anticorrosion</h3>
+        <ul>
+            <li class="danger">Jamais de disqueuse !</li>
+            <li class="good">Utiliser une grignoteuse pour couper les tôles (ne brûle pas la protection anticorrosion).
+            </li>
+            <li>Éviter le contact direct Alu/Acier (électrolyse) et Zinc/Bois traité à l'arsenic.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Interdit : Couper les bacs acier à la disqueuse. Les étincelles incrustent des
+                particules de fer et brûlent le galva = Rouille immédiate.</li>
+            <li class="good">✅ Indispensable : Poser un joint d'étanchéité (bande butyle) dans tous les recouvrements.
+                Sans cela, le vent poussera l'eau à l'intérieur.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.09 (AQC) - Toitures Tropicales (Outre-Mer).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'siphon': res = "👉 Cause : Siphonnage par vent fort. Solution : Poser des bandes d'étanchéité entre les tôles."; break;
+                case 'rouille': res = "👉 Cause : Découpe à la disqueuse probable. Traiter les chants ou remplacer."; break;
+                case 'fixation': res = "👉 Cause : Absence de pontet (cale) ou serrage inadapté. Risque d'infiltration par la vis."; break;
+                case 'pente': res = "👉 Risque : Pente trop faible pour évacuer l'eau sous cyclone. Augmenter recouvrements et étanchéité."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

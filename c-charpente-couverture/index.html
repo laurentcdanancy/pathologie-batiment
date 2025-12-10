@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil – Charpente & Toitures</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            height: 50px;
+            position: absolute;
+            left: 20px;
+            top: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        /* NAVBAR HORIZONTALE */
+        nav {
+            background: #2c3e50;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 5px 10px;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 4px;
+            background: #34495e;
+        }
+
+        nav a:hover {
+            background: #27ae60;
+        }
+
+        /* SIDEBAR BURGER */
+        .sidebar {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #34495e;
+            overflow-x: hidden;
+            transition: 0.3s;
+            padding-top: 60px;
+        }
+
+        .sidebar a {
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #fff;
+            display: block;
+            transition: 0.2s;
+        }
+
+        .sidebar a:hover {
+            background: #27ae60;
+        }
+
+        .burger {
+            font-size: 30px;
+            cursor: pointer;
+            color: #fff;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #27ae60;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="logo.png" alt="Logo">
+        <h1>Accueil – Charpente & Toitures</h1>
+        <p>Prévenir et diagnostiquer les pathologies des charpentes et couvertures</p>
+        <span class="burger" onclick="toggleNav()">☰</span>
+    </header>
+
+    <!-- NAVBAR HORIZONTALE : un bouton par page -->
+    <nav>
+        <a href="condensation-toit.html">Condensation toit</a>
+        <a href="path-charpente-lamel.html">Charpente lamellé-collé</a>
+        <a href="path-deform-fermette.html">Déformations fermettes</a>
+        <a href="path-efondre-toitleger.html">Effondrement toits légers</a>
+        <a href="path-infiltration-couverture.html">Infiltrations couverture</a>
+        <a href="path-toiture-lourd.html">Toitures lourdes</a>
+        <a href="path-toiture-terasse.html">Toitures terrasses</a>
+        <a href="path-toiture-tradi.html">Toitures traditionnelles</a>
+        <a href="path-toiture-tropical.html">Toitures tropicales</a>
+        <a href="path-trans-amenment-comble.html">Transformation aménagement combles</a>
+        <a href="../index.html">Accueil Pathalogie</a>
+    </nav>
+
+    <!-- SIDEBAR BURGER -->
+    <div id="mySidebar" class="sidebar">
+        <a href="javascript:void(0)" onclick="toggleNav()">✖ Fermer</a>
+        <a href="#objectif">🎯 Objectif</a>
+        <a href="#raison">📌 Raison</a>
+        <a href="#presentation">📝 Présentation</a>
+        <a href="#idee">💡 L’idée</a>
+        <a href="#points">🔑 Points forts</a>
+        <a href="#pages">📂 Pages</a>
+    </div>
+
+    <!-- SECTIONS -->
+    <section id="objectif">
+        <h2>🎯 Objectif</h2>
+        <p>Donner aux professionnels et apprentis une base claire pour comprendre et prévenir les pathologies
+            des charpentes et des toitures.</p>
+    </section>
+
+    <section id="raison">
+        <h2>📌 Raison</h2>
+        <p>Les désordres sur les charpentes et couvertures (condensation, infiltrations, effondrements) compromettent
+            la sécurité et la durabilité des bâtiments. Ce site centralise les fiches pour faciliter diagnostic et
+            prévention.</p>
+    </section>
+
+    <section id="presentation">
+        <h2>📝 Présentation</h2>
+        <p>Chaque fiche est interactive et synthétise les pathologies, leurs causes, les bonnes pratiques et
+            les règles d’or. L’index est le point d’entrée pour naviguer entre les thèmes.</p>
+    </section>
+
+    <section id="idee">
+        <h2>💡 L’idée</h2>
+        <p>Créer une bibliothèque numérique exhaustive pour les pathologies des charpentes et toitures,
+            utilisable en formation et sur chantier.</p>
+    </section>
+
+    <section id="points">
+        <h2>🔑 Points forts</h2>
+        <ul>
+            <li>Interface moderne et intuitive.</li>
+            <li>Navigation rapide entre les fiches.</li>
+            <li>Diagnostics interactifs pour apprentissage actif.</li>
+            <li>Contenu validé par références techniques (DTU, Avis Techniques, guides professionnels).</li>
+        </ul>
+    </section>
+
+    <section id="pages">
+        <h2>📂 Pages disponibles</h2>
+        <p>Accédez directement aux fiches via la barre de navigation ci-dessus.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 – Accueil du dossier Charpente & Toitures
+    </footer>
+
+    <script>
+        function toggleNav() {
+            let sidebar = document.getElementById("mySidebar");
+            if (sidebar.style.width === "250px") {
+                sidebar.style.width = "0";
+            } else {
+                sidebar.style.width = "250px";
+            }
+        }
+    </script>
+</body>
+
+</html>

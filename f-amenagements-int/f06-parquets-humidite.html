@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Parquets : Risques liés à l’humidité – Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #795548, #a1887f);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #795548;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #795548;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #5d4037;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Parquets et humidité</h1>
+        <p>Aménagements intérieurs : Déformations, soulèvements et dégradations liées à l’eau</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les parquets sont sensibles à l’humidité et présentent fréquemment :</p>
+        <ul>
+            <li>❌ Gonflement ou soulèvement des lames.</li>
+            <li>❌ Fissuration ou déformation du bois.</li>
+            <li>❌ Décollement du revêtement.</li>
+            <li>❌ Dégradations esthétiques et perte de confort.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Humidité résiduelle.</td>
+                <td>Support mal séché, absence de barrière étanche.</td>
+            </tr>
+            <tr>
+                <td><strong>Pose</strong></td>
+                <td>Soulèvements / déformations.</td>
+                <td>Absence de joints périphériques, pose trop serrée.</td>
+            </tr>
+            <tr>
+                <td><strong>Ventilation</strong></td>
+                <td>Condensation sous parquet.</td>
+                <td>Absence de ventilation des pièces humides.</td>
+            </tr>
+            <tr>
+                <td><strong>Entretien</strong></td>
+                <td>Dégradations du bois.</td>
+                <td>Nettoyage à grande eau, absence de protection hydrofuge.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support humide</button>
+            <button class="btn" onclick="diagnostic('pose')">Soulèvements / déformations</button>
+            <button class="btn" onclick="diagnostic('ventilation')">Condensation sous parquet</button>
+            <button class="btn" onclick="diagnostic('entretien')">Dégradations du bois</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Support :</strong> Vérifier séchage complet, prévoir barrière étanche si nécessaire.</li>
+            <li><strong>Pose :</strong> Respecter joints périphériques et prescriptions du DTU 51.2.</li>
+            <li><strong>Ventilation :</strong> Prévoir ventilation efficace des pièces humides.</li>
+            <li><strong>Entretien :</strong> Nettoyer avec produits adaptés, éviter excès d’eau.</li>
+            <li><strong>Protection :</strong> Employer finitions hydrofuges pour limiter pénétration d’humidité.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Poser parquet sur support humide, négliger joints périphériques, nettoyer à
+                grande eau.</li>
+            <li class="good">✅ Essentiel : Sécher le support, respecter DTU, assurer ventilation et protection
+                hydrofuge.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.06 "Parquets et risques liés à l’humidité" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support humide : prévoir séchage complet et barrière étanche."; break;
+                case 'pose': res = "👉 Pose trop serrée : respecter joints périphériques selon DTU 51.2."; break;
+                case 'ventilation': res = "👉 Condensation : prévoir ventilation efficace des pièces humides."; break;
+                case 'entretien': res = "👉 Entretien inadapté : éviter nettoyage à grande eau, utiliser produits adaptés."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

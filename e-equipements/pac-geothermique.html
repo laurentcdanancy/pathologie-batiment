@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pompe à Chaleur (PAC) Géothermique : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Adaptation de la couleur au thème de la fiche (Cyan/Bleu) */
+            background: linear-gradient(135deg, #00aeef, #0077c8);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0077c8;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #00aeef;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #0077c8;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Pompe à Chaleur Géothermique</h1>
+        <p>Captage sur nappe ou sonde : Colmatage, Rupture et Dimensionnement</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Le problème majeur est la mise en sécurité du système thermodynamique, entraînant une absence totale de
+            chauffage.
+            Les causes varient selon le type de captage : sur nappe phréatique (eau/eau) ou sur sonde
+            verticale/horizontale (eau glycolée/eau ou sol/sol).</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de captage</th>
+                <th>Problème Technique</th>
+                <th>Cause Racine</th>
+            </tr>
+            <tr>
+                <td><strong>Sur Nappe (Eau/Eau)</strong></td>
+                <td>Colmatage / Perforation de l'échangeur.</td>
+                <td>Particules, boues, corrosion. Absence de filtre (500µm) ou d'échangeur de barrage en inox.</td>
+            </tr>
+            <tr>
+                <td><strong>Sur Nappe (Eau/Eau)</strong></td>
+                <td>Manque d'échange thermique.</td>
+                <td>Débit de la nappe insuffisant. Écart de température prélèvement/rejet mal calculé.</td>
+            </tr>
+            <tr>
+                <td><strong>Sur Sonde (Verticale/Horizontale)</strong></td>
+                <td>Insuffisance de puissance de captage.</td>
+                <td>Tubes trop proches (< 40 cm), mauvais remblaiement, purge d'air inefficace.</td>
+            </tr>
+            <tr>
+                <td><strong>Sur Sonde (Verticale/Horizontale)</strong></td>
+                <td>Rupture de canalisation.</td>
+                <td>Mouvement de terrain, racines d'arbres (distance < 2m), proximité réseaux.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('nappe')">Débit d'eau de nappe faible</button>
+            <button class="btn" onclick="diagnostic('boue')">Eau de forage boueuse/corrosive</button>
+            <button class="btn" onclick="diagnostic('sonde')">Sonde percée / Fuite glycol</button>
+            <button class="btn" onclick="diagnostic('arbre')">Arbres proches du capteur</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Étude de faisabilité :</strong> Indispensable (par un BE spécialisé) pour valider la nature du
+                sol et le débit de la nappe.</li>
+            <li><strong>Filtration :</strong> Installer un filtre (500 microns) et un échangeur de barrage (inox) pour
+                protéger la PAC sur nappe.</li>
+            <li><strong>Distances :</strong> Respecter les écartements entre tubes (40-60 cm) et avec l'environnement
+                (2m des arbres, 3m des fondations).</li>
+            <li><strong>Entretien :</strong> Contrôle du glycol (pH), nettoyage des filtres et échangeurs, contrôle
+                d'étanchéité annuel.</li>
+            <li><strong>Dimensionnement :</strong> Calculer selon la norme EN 12831 et valider par des tests de débit
+                (pompage d'essai).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Planter des arbres sur le capteur horizontal, ne pas mettre de filtre sur
+                l'eau de nappe, sous-dimensionner la surface de captage.</li>
+            <li class="good">✅ Essentiel : Analyser l'eau de forage, respecter les distances de sécurité et faire
+                valider le débit par un foreur professionnel.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.12 "Pompe à chaleur géothermique" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'nappe': res = "👉 Débit insuffisant : La puissance de la nappe a été surestimée ou la pompe est mal dimensionnée. Faire un essai de débit."; break;
+                case 'boue': res = "👉 Colmatage : Risque de destruction de l'échangeur. Installer un échangeur de barrage et une filtration adaptée."; break;
+                case 'sonde': res = "👉 Rupture : Mouvement de terrain ou blessure du tube lors du remblaiement (absence de lit de sable)."; break;
+                case 'arbre': res = "👉 Racines : Les racines peuvent percer les capteurs horizontaux. Distance minimale de 2m à respecter."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

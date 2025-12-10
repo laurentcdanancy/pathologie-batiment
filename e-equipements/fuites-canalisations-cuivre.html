@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fuites de canalisations en cuivre : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Fuites de canalisations en cuivre</h1>
+        <p>Pathologies et diagnostic des réseaux incorporés dans les dalles</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les canalisations en cuivre, largement utilisées en distribution d’eau, peuvent subir des corrosions internes
+            (pitting, corrosion-érosion) ou externes (eaux de lavage, produits agressifs).
+            Ces phénomènes entraînent percements et fuites dans les dalles.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de corrosion</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Corrosion externe</strong></td>
+                <td>Eaux de lavage stagnantes dans gaines non étanches, présence de chlorures/sulfates.</td>
+                <td>Attaque rapide des tubes, percements localisés.</td>
+            </tr>
+            <tr>
+                <td><strong>Pitting I</strong></td>
+                <td>Eau froide minéralisée, cuivre recuit/écroui, résidus carbonés ou oxydes après brasure.</td>
+                <td>Piqûres internes, fuites ponctuelles.</td>
+            </tr>
+            <tr>
+                <td><strong>Pitting II</strong></td>
+                <td>Eau chaude peu minéralisée, rapport bicarbonate/sulfates &lt; 1.</td>
+                <td>Corrosion interne (rare en France).</td>
+            </tr>
+            <tr>
+                <td><strong>Corrosion-érosion</strong></td>
+                <td>Circuits bouclés, vitesse excessive, géométrie défavorable, particules solides/gazeuses.</td>
+                <td>Érosion accélérée, pertes de charge, percements.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel type de corrosion est constaté ?</p>
+            <button class="btn" onclick="diagnostic('externe')">Corrosion externe</button>
+            <button class="btn" onclick="diagnostic('pitting1')">Pitting I</button>
+            <button class="btn" onclick="diagnostic('pitting2')">Pitting II</button>
+            <button class="btn" onclick="diagnostic('erosion')">Corrosion-érosion</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Utiliser fourreaux continus et étanches, dépassant de 3 cm au-dessus du sol fini.</li>
+            <li>Employer tubes conformes NF EN 1057 et marque NF.</li>
+            <li>Éviter surchauffe des tubes lors des brasures.</li>
+            <li>Analyser la qualité de l’eau (pH ≥ 6,5, minéralisation, traitement).</li>
+            <li>Limiter vitesse de circulation (&lt; 0,5 m/s en continu, &lt; 2 m/s en régime prolongé).</li>
+            <li>Concevoir circuits avec rayons de courbure adaptés et éviter changements brusques de direction.</li>
+            <li>Éviter particules solides ou gazeuses dans l’eau.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Gaines non étanches, surchauffe des tubes, vitesse excessive de circulation.
+            </li>
+            <li class="good">✅ Essentiel : Employer tubes certifiés, respecter DTU 60.1/60.5, analyser l’eau et
+                concevoir circuits conformes.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.01 "Fuites de canalisations en cuivre incorporées dans les
+        dalles" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'externe': res = "👉 Corrosion externe : eaux de lavage stagnantes, chlorures/sulfates agressifs."; break;
+                case 'pitting1': res = "👉 Pitting I : eau froide minéralisée, cuivre recuit/écroui, résidus carbonés."; break;
+                case 'pitting2': res = "👉 Pitting II : eau chaude peu minéralisée, rapport bicarbonate/sulfates < 1."; break;
+                case 'erosion': res = "👉 Corrosion-érosion : circuits bouclés, vitesse excessive, particules solides/gazeuses."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

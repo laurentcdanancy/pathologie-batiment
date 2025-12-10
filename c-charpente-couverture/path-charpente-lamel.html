@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Charpentes en Lamellé-Collé : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Charpentes en Lamellé-Collé</h1>
+        <p>De la simple fissuration à la rupture structurelle</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Bien que le risque de rupture complète soit rare, l'apparition de fissures sur le lamellé-collé (LC) doit
+            être analysée avec soin. Il ne faut pas confondre un phénomène naturel de séchage avec un défaut structurel
+            grave.</p>
+        <p>Il faut distinguer trois types de pathologies :</p>
+        <ul>
+            <li>Les <strong>gerces</strong> de dessiccation (séchage).</li>
+            <li>Les <strong>délaminages</strong> (décollement).</li>
+            <li>Les <strong>fentes</strong> (amorces de rupture).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Identifier le type de fissure</h2>
+        <table>
+            <tr>
+                <th>Type de désordre</th>
+                <th>Cause probable</th>
+                <th>Gravité / Détails</th>
+            </tr>
+            <tr>
+                <td><strong>Gerces de dessiccation</strong></td>
+                <td>Rétraction hydrique (le bois sèche).</td>
+                <td>Souvent en partie courante ou bloquées par des assemblages. Lié à une ambiance trop sèche par
+                    rapport à la fabrication.</td>
+            </tr>
+            <tr>
+                <td><strong>Délaminages</strong></td>
+                <td>Défaut de fabrication en usine.</td>
+                <td>Mauvais collage (manque de colle, serrage insuffisant, bois mal préparé). Problème industriel.</td>
+            </tr>
+            <tr>
+                <td><strong>Fentes structurelles</strong></td>
+                <td>Sollicitation mécanique anormale.</td>
+                <td>Signe d'un comportement structurel dangereux. Souvent dû à la <em>traction transversale</em> (effort
+                    perpendiculaire au fil du bois).</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif (Quelle origine ?)</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le contexte de la fissure ?</p>
+            <button class="btn" onclick="diagnostic('sechage')">Ambiance très sèche</button>
+            <button class="btn" onclick="diagnostic('colle')">Lamelles qui se décollent</button>
+            <button class="btn" onclick="diagnostic('traction')">Fente importante / Effort</button>
+            <button class="btn" onclick="diagnostic('ete')">Montage en été (Chaleur)</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+
+        <h3>1. Fabrication et Conception</h3>
+        <ul>
+            <li>Fabriquer les éléments avec un taux d'humidité proche de celui de l'état final (équilibre
+                hygroscopique).</li>
+            <li>Éviter les essences à fort retrait tangentiel.</li>
+            <li><strong>Attention aux calculs :</strong> Les anciennes règles (CB71) surestimaient la résistance à la
+                traction transversale. Les normes actuelles (NF P 21-400) sont plus sévères (0,15 à 0,30 MPa).</li>
+        </ul>
+
+        <h3>2. Transport et Chantier</h3>
+        <ul>
+            <li>Protéger les éléments des variations climatiques.</li>
+            <li><strong>Ne pas emballer de manière étanche</strong> (risque de condensation et reprise d'humidité).</li>
+            <li>Coordonner la pose avec le couvreur pour une mise hors d'eau rapide.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Sous-estimer les efforts de traction transversale et de cisaillement
+                longitudinal dans les plans de collage (cause majeure de rupture).</li>
+            <li class="good">✅ Essentiel : Adapter le taux d'humidité du bois lors de la fabrication aux conditions
+                réelles d'utilisation finale pour éviter le travail excessif du matériau.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.03 "Lamellé-Collé : De la fissuration à la rupture" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'sechage': res = "👉 Diagnostic : Gerces de dessiccation. Le bois perd son humidité et se rétracte."; break;
+                case 'colle': res = "👉 Diagnostic : Délaminage. Défaut de fabrication (mauvais collage usine)."; break;
+                case 'traction': res = "👉 Diagnostic : Fente structurelle (Danger). Vérifier les contraintes de traction transversale."; break;
+                case 'ete': res = "👉 Cause : Hautes températures lors du levage. Retrait rapide du bois (surtout si fort retrait tangentiel)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

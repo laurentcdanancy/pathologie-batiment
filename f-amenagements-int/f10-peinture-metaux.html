@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres des systèmes de peinture sur métaux : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #616161, #9e9e9e);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #616161;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #616161;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #424242;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres des systèmes de peinture sur métaux</h1>
+        <p>Aménagements intérieurs : Corrosion, décollements et défauts d’adhérence</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les systèmes de peinture sur métaux présentent fréquemment :</p>
+        <ul>
+            <li>❌ Décollement généralisé sur acier galvanisé (interface zinc/peinture).</li>
+            <li>❌ Départs de corrosion sur supports mal préparés.</li>
+            <li>❌ Cloquages et corrosion filiforme sur aluminium prélaqué.</li>
+            <li>❌ Sous-épaisseur de peinture sur menuiseries acier.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de métal</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Acier galvanisé</strong></td>
+                <td>Décollement peinture.</td>
+                <td>Absence de primaire, réaction liant/zinc, surface mal préparée.</td>
+            </tr>
+            <tr>
+                <td><strong>Acier brut</strong></td>
+                <td>Corrosion rapide.</td>
+                <td>Oxydes non éliminés, épaisseur de film insuffisante.</td>
+            </tr>
+            <tr>
+                <td><strong>Aluminium</strong></td>
+                <td>Cloquages filiformes.</td>
+                <td>Présence de chlorures, préparation insuffisante, absence de label Qualimarine.</td>
+            </tr>
+            <tr>
+                <td><strong>Menuiseries acier</strong></td>
+                <td>Corrosion généralisée.</td>
+                <td>Sous-épaisseur de peinture, absence de certification Qualisteelcoat.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('galva')">Décollement sur acier galvanisé</button>
+            <button class="btn" onclick="diagnostic('acier')">Corrosion acier brut</button>
+            <button class="btn" onclick="diagnostic('alu')">Cloquages aluminium</button>
+            <button class="btn" onclick="diagnostic('menuiserie')">Corrosion menuiseries acier</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Préparation :</strong> Éliminer oxydes, dégraisser, chanfreiner angles, appliquer primaire
+                adapté.</li>
+            <li><strong>Épaisseur :</strong> Respecter épaisseurs minimales des couches pour garantir protection
+                anticorrosion.</li>
+            <li><strong>Conditions :</strong> Respecter température, humidité et temps de séchage lors de l’application.
+            </li>
+            <li><strong>Choix produit :</strong> Adapter protection au milieu (urbain, marin, industriel), privilégier
+                galvanisation à chaud.</li>
+            <li><strong>Labels :</strong> Employer menuiseries alu Qualimarine/Qualicoat et menuiseries acier
+                Qualisteelcoat.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Appliquer peinture sans préparation, négliger épaisseur, ignorer conditions
+                climatiques.</li>
+            <li class="good">✅ Essentiel : Préparer soigneusement le support, choisir produit adapté et respecter
+                normes/labels.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.10 "Désordres des systèmes de peinture sur métaux" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'galva': res = "👉 Acier galvanisé : prévoir primaire, éliminer oxydes/huiles, éviter peintures glycéro incompatibles."; break;
+                case 'acier': res = "👉 Acier brut : éliminer oxydes, respecter épaisseur de film, appliquer primaire anticorrosion."; break;
+                case 'alu': res = "👉 Aluminium : cloquages filiformes dus aux chlorures. Employer profilés Qualimarine/Qualicoat."; break;
+                case 'menuiserie': res = "👉 Menuiseries acier : corrosion par sous-épaisseur. Employer systèmes certifiés Qualisteelcoat."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

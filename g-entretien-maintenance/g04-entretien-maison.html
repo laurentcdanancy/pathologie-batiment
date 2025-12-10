@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien & Maintenance – Maison individuelle : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #27ae60;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #27ae60;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #1e8449;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Entretien & Maintenance – Maison individuelle</h1>
+        <p>Prévenir les désordres par un suivi régulier</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Sans entretien régulier, une maison individuelle présente rapidement :</p>
+        <ul>
+            <li>❌ Dégradations des revêtements (peintures, sols, façades).</li>
+            <li>❌ Humidité et infiltrations non détectées.</li>
+            <li>❌ Dysfonctionnements des équipements (chauffage, VMC, plomberie).</li>
+            <li>❌ Risques de sécurité (électricité, menuiseries, garde-corps).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Domaine</th>
+                <th>Problème</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Façades</strong></td>
+                <td>Salissures, fissures</td>
+                <td>Absence de nettoyage, défaut de ravalement périodique</td>
+            </tr>
+            <tr>
+                <td><strong>Toitures</strong></td>
+                <td>Infiltrations</td>
+                <td>Absence de contrôle des tuiles, gouttières obstruées</td>
+            </tr>
+            <tr>
+                <td><strong>Plomberie</strong></td>
+                <td>Fuites</td>
+                <td>Joints vieillissants, absence de maintenance préventive</td>
+            </tr>
+            <tr>
+                <td><strong>Équipements</strong></td>
+                <td>Pannes</td>
+                <td>Absence d’entretien annuel (chaudière, VMC, électricité)</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('facade')">Façade fissurée / salie</button>
+            <button class="btn" onclick="diagnostic('toiture')">Infiltration toiture</button>
+            <button class="btn" onclick="diagnostic('plomberie')">Fuite plomberie</button>
+            <button class="btn" onclick="diagnostic('equipement')">Panne équipement</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Façades :</strong> Nettoyage régulier, ravalement tous les 10 ans.</li>
+            <li><strong>Toitures :</strong> Vérification annuelle des tuiles et gouttières.</li>
+            <li><strong>Plomberie :</strong> Contrôle des joints et flexibles, entretien préventif.</li>
+            <li><strong>Équipements :</strong> Entretien annuel chaudière, VMC, tableau électrique.</li>
+            <li><strong>Contrôles :</strong> Carnet d’entretien maison, suivi périodique par corps d’état.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Négliger l’entretien, attendre la panne ou l’infiltration.</li>
+            <li class="good">✅ Essentiel : Planifier un entretien régulier, consigner les interventions, respecter DTU
+                et obligations légales.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Entretien & Maintenance – Maison individuelle
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'facade': res = "👉 Façade : prévoir nettoyage régulier et ravalement décennal."; break;
+                case 'toiture': res = "👉 Toiture : vérifier tuiles et gouttières chaque année."; break;
+                case 'plomberie': res = "👉 Plomberie : contrôler joints et flexibles, entretien préventif."; break;
+                case 'equipement': res = "👉 Équipements : entretien annuel chaudière, VMC, tableau électrique."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

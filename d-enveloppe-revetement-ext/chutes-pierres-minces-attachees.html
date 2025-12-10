@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chutes de pierres minces attachées : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Chutes de pierres minces attachées</h1>
+        <p>Pathologies et diagnostic des revêtements muraux en pierre</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Bien que la pathologie soit en régression, deux phénomènes principaux sont à l’origine des désordres :
+            la mise en compression des plaques (liée aux techniques de mise en œuvre et aux fixations) et la décohésion
+            granulaire (liée à la nature pétrographique des pierres).
+            Les désordres peuvent aller jusqu’à la chute des éléments, avec risques graves pour la sécurité.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Mise en compression</strong></td>
+                <td>Joints trop étroits, absence de jeu, non-respect des joints de dilatation, attaches mal posées.</td>
+                <td>Fissuration, éclats, chute de pierres.</td>
+            </tr>
+            <tr>
+                <td><strong>Fixations défaillantes</strong></td>
+                <td>Agrafes absentes ou mal posées, chevilles mal implantées, attaches trop proches des armatures.</td>
+                <td>Décollement, cassures au niveau des attaches.</td>
+            </tr>
+            <tr>
+                <td><strong>Nature pétrographique</strong></td>
+                <td>Décohésion granulaire (marbres, schistes), fissures ou éclats au voisinage des trous forés.</td>
+                <td>Délitement, fragilisation de la pierre.</td>
+            </tr>
+            <tr>
+                <td><strong>Points singuliers</strong></td>
+                <td>Collage et liaisons mécaniques mal réalisés, défauts en arêtes et encadrements.</td>
+                <td>Infiltrations, fissurations localisées.</td>
+            </tr>
+            <tr>
+                <td><strong>Désordres esthétiques</strong></td>
+                <td>Migration de mastic, oxydation, coulures.</td>
+                <td>Taches grasses, altération visuelle.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('compression')">Mise en compression</button>
+            <button class="btn" onclick="diagnostic('fixation')">Fixations défaillantes</button>
+            <button class="btn" onclick="diagnostic('pierre')">Nature pétrographique</button>
+            <button class="btn" onclick="diagnostic('singulier')">Points singuliers</button>
+            <button class="btn" onclick="diagnostic('esthetique')">Désordres esthétiques</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Respecter NF DTU 55.2 pour la mise en œuvre des pierres minces attachées.</li>
+            <li>Contrôler la nature pétrographique (résistance au gel, dilatation thermique, décohésion granulaire).
+            </li>
+            <li>Vérifier caractéristiques mécaniques et anticorrosion des attaches.</li>
+            <li>Assurer cohésion et compatibilité du support (résistance > 15 MPa).</li>
+            <li>Préférer la pose à joints libres pour éviter compression et report de charges.</li>
+            <li>Porter une attention particulière aux points singuliers (arêtes, encadrements, couvertines).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Joints trop étroits, absence de dilatation, attaches mal posées, pierres
+                fragiles non adaptées.</li>
+            <li class="good">✅ Essentiel : Respecter DTU 55.2, analyser la nature de la pierre, assurer fixations
+                conformes et pose à joints libres.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.11 "Chutes de pierres minces attachées" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'compression': res = "👉 Cause : Mise en compression (joints trop étroits, absence de jeu, dilatation)."; break;
+                case 'fixation': res = "👉 Cause : Fixations défaillantes (agrafes absentes, chevilles mal implantées)."; break;
+                case 'pierre': res = "👉 Cause : Nature pétrographique (décohésion granulaire, fissures au voisinage des attaches)."; break;
+                case 'singulier': res = "👉 Cause : Points singuliers mal traités (collage, arêtes, encadrements)."; break;
+                case 'esthetique': res = "👉 Cause : Désordres esthétiques (migration de mastic, oxydation, coulures)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

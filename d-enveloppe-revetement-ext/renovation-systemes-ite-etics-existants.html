@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rénovation des systèmes ITE (ETICS) existants : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Rénovation des systèmes ITE (ETICS) existants</h1>
+        <p>Pathologies et diagnostic des isolations thermiques par l’extérieur en rénovation</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les systèmes ETICS existants peuvent présenter des désordres lors de leur rénovation : condensation,
+            moisissures, décollement de l’isolant, arrachage de la finition d’origine, apparition de nouvelles fissures.
+        </p>
+        <p>Ces désordres dits de « 2e génération » apparaissent lorsque les travaux de rénovation ne tiennent pas compte
+            de l’état initial du complexe et de sa compatibilité avec les nouveaux produits appliqués.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Moisissures / condensation</strong></td>
+                <td>Recouvrement par film peu microporeux, ventilation insuffisante, zones froides.</td>
+                <td>Condensation interne, développement de moisissures.</td>
+            </tr>
+            <tr>
+                <td><strong>Fissures nouvelles</strong></td>
+                <td>Film mince appliqué sur support fissuré, absence de résistance aux mouvements thermiques.</td>
+                <td>Fissuration du revêtement rénové.</td>
+            </tr>
+            <tr>
+                <td><strong>Arrachage finition</strong></td>
+                <td>Tensions exercées par nouvelle couche sur ancienne finition.</td>
+                <td>Décollement du complexe de finition.</td>
+            </tr>
+            <tr>
+                <td><strong>Décollement isolant</strong></td>
+                <td>Collage initial insuffisant, efforts de vent pression/dépression.</td>
+                <td>Arrachement des panneaux isolants.</td>
+            </tr>
+            <tr>
+                <td><strong>Désordres partie basse</strong></td>
+                <td>Chocs accidentels ou malveillance, absence de double armature.</td>
+                <td>Détérioration du complexe en soubassement.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('moisissure')">Moisissures / condensation</button>
+            <button class="btn" onclick="diagnostic('fissure')">Fissures nouvelles</button>
+            <button class="btn" onclick="diagnostic('arrachage')">Arrachage finition</button>
+            <button class="btn" onclick="diagnostic('isolant')">Décollement isolant</button>
+            <button class="btn" onclick="diagnostic('basse')">Désordres partie basse</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Réaliser un diagnostic préalable complet (humidité, adhérence, fissures, compatibilité produits).</li>
+            <li>Utiliser procédés évalués (ATEc, ETE, DTA) et respecter les règles professionnelles ETICS.</li>
+            <li>Prévoir autocontrôles et archivage photographique à chaque étape.</li>
+            <li>Adapter la technique : entretien simple, pelage, bardage/vêtage, dépose totale selon état.</li>
+            <li>Maintenir la perméance de la façade pour éviter condensation et moisissures.</li>
+            <li>Prévoir double armature en partie basse pour résistance aux chocs.</li>
+            <li>Rénover tous les 10 ans et entretenir régulièrement.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Recouvrir un ETICS fissuré par un film mince, utiliser produits non
+                compatibles, négliger diagnostic.</li>
+            <li class="good">✅ Essentiel : Respecter règles professionnelles ETICS, réaliser autocontrôles, choisir
+                procédés évalués et adaptés au support.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.09 "Rénovation des systèmes ITE (ETICS) existants" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'moisissure': res = "👉 Désordre : Moisissures / condensation (film peu microporeux, ventilation insuffisante)."; break;
+                case 'fissure': res = "👉 Désordre : Fissures nouvelles (film mince sur support fissuré, mouvements thermiques)."; break;
+                case 'arrachage': res = "👉 Désordre : Arrachage finition (tensions entre couches anciennes et nouvelles)."; break;
+                case 'isolant': res = "👉 Désordre : Décollement isolant (collage insuffisant, efforts de vent)."; break;
+                case 'basse': res = "👉 Désordre : Partie basse (chocs, absence de double armature)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>VMC – Défauts et désordres : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #e67e22, #f39c12);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #e67e22;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #e67e22;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #ca6f1e;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Défauts des systèmes VMC</h1>
+        <p>Ventilation mécanique contrôlée : Dysfonctionnements, humidité et impacts</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Les défauts de VMC provoquent :</p>
+        <ul>
+            <li>❌ Condensation et humidité excessive dans les pièces.</li>
+            <li>❌ Dégradations des finitions (peintures, plâtres, papiers peints).</li>
+            <li>❌ Mauvaise qualité de l’air intérieur (polluants, CO₂, odeurs).</li>
+            <li>❌ Inconfort thermique et acoustique.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Insuffisance d’extraction</strong></td>
+                <td>Air vicié non évacué</td>
+                <td>Débit insuffisant, bouches obstruées, ventilateur défaillant</td>
+            </tr>
+            <tr>
+                <td><strong>Insuffisance d’entrée d’air</strong></td>
+                <td>Renouvellement d’air limité</td>
+                <td>Entrées d’air bouchées, menuiseries trop étanches</td>
+            </tr>
+            <tr>
+                <td><strong>Condensation</strong></td>
+                <td>Humidité dans gaines</td>
+                <td>Absence d’isolation, gaines mal posées, exfiltrations</td>
+            </tr>
+            <tr>
+                <td><strong>Bruit</strong></td>
+                <td>Nuisances sonores</td>
+                <td>Ventilateur mal dimensionné, gaines trop longues ou mal fixées</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('extraction')">Air vicié non évacué</button>
+            <button class="btn" onclick="diagnostic('entree')">Pas d’entrée d’air</button>
+            <button class="btn" onclick="diagnostic('condensation')">Condensation dans gaines</button>
+            <button class="btn" onclick="diagnostic('bruit')">Bruit excessif</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Dimensionnement :</strong> Respecter débits réglementaires selon type de logement.</li>
+            <li><strong>Entrées d’air :</strong> Prévoir grilles adaptées, éviter obturations.</li>
+            <li><strong>Gaines :</strong> Poser gaines isolées, limiter longueurs et coudes.</li>
+            <li><strong>Ventilateur :</strong> Choisir modèle silencieux et adapté au débit.</li>
+            <li><strong>Contrôles :</strong> Vérifier fonctionnement et débits à la réception.</li>
+            <li><strong>Entretien :</strong> Nettoyer régulièrement bouches et entrées d’air.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Obstruer entrées d’air, négliger isolation des gaines, ignorer nuisances
+                sonores.</li>
+            <li class="good">✅ Essentiel : Dimensionner correctement, assurer entretien régulier, respecter DTU
+                ventilation.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique VMC – Défauts et désordres
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'extraction': res = "👉 Extraction insuffisante : vérifier ventilateur, bouches et débits."; break;
+                case 'entree': res = "👉 Entrées d’air bouchées : déboucher grilles, vérifier menuiseries."; break;
+                case 'condensation': res = "👉 Condensation : isoler gaines, vérifier pose et étanchéité."; break;
+                case 'bruit': res = "👉 Bruit : choisir ventilateur silencieux, limiter longueurs de gaines."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pompes à Chaleur (PAC) Air/Eau : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Adaptation de la couleur au thème de la fiche (Cyan/Bleu) */
+            background: linear-gradient(135deg, #00aeef, #0077c8);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0077c8;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #00aeef;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #0077c8;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Pompes à Chaleur (PAC) Air/Eau</h1>
+        <p>Pathologies : Dimensionnement, incompatibilité température, microfuites</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>La PAC Air/Eau transfère la chaleur de l'air extérieur vers le réseau de chauffage.
+            L'insuffisance de chauffage est le problème principal, dû à des erreurs de conception (dimensionnement) ou
+            d'exécution (microfuites, réglages).
+            En rénovation, l'incompatibilité avec les anciens radiateurs est une cause fréquente de désordre.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Problème</th>
+                <th>Origine Technique</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Sous-dimensionnement</strong></td>
+                <td>Puissance trop faible pour les besoins du bâti.</td>
+                <td>Fonctionnement continu, cycles de dégivrage fréquents, usure prématurée, prise en glace.</td>
+            </tr>
+            <tr>
+                <td><strong>Sur-dimensionnement</strong></td>
+                <td>Puissance trop élevée.</td>
+                <td>Courts-cycles (marche/arrêt fréquents) réduisant la durée de vie du compresseur.</td>
+            </tr>
+            <tr>
+                <td><strong>Incompatibilité Température</strong></td>
+                <td>PAC basse température (50°C) sur radiateurs haute température (80°C).</td>
+                <td>Inconfort thermique par grand froid (la PAC ne peut pas chauffer assez l'eau).</td>
+            </tr>
+            <tr>
+                <td><strong>Microfuites</strong></td>
+                <td>Fuite de fluide frigorigène aux raccords.</td>
+                <td>Baisse de performance progressive, arrêt de la machine.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel symptôme constatez-vous ?</p>
+            <button class="btn" onclick="diagnostic('froid')">Froid en hiver (Rénovation)</button>
+            <button class="btn" onclick="diagnostic('cycle')">La PAC s'allume/s'éteint sans cesse</button>
+            <button class="btn" onclick="diagnostic('glace')">Prise en glace du groupe extérieur</button>
+            <button class="btn" onclick="diagnostic('perf')">Baisse de performance lente</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Bilan Thermique :</strong> Calculer les déperditions selon la norme EN 12831. La PAC + appoint
+                doit couvrir 120% des besoins.</li>
+            <li><strong>Rénovation :</strong> Vérifier la compatibilité avec les émetteurs existants. Remplacer par des
+                radiateurs basse température ou prévoir une relève (chaudière).</li>
+            <li><strong>Ballon Tampon :</strong> Souvent nécessaire pour éviter les courts-cycles et assurer un volume
+                d'eau suffisant.</li>
+            <li><strong>Entretien :</strong> Obligatoire pour les circuits > 2 kg de fluide (contrôle d'étanchéité
+                annuel). Nettoyage de l'échangeur extérieur.</li>
+            <li><strong>Acoustique :</strong> Respecter les distances avec le voisinage (bruit de l'unité extérieure).
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Remplacer une chaudière fioul par une PAC sans vérifier la température des
+                radiateurs (risque de froid), surdimensionner "par sécurité" (courts-cycles).</li>
+            <li class="good">✅ Essentiel : Faire un bilan thermique précis, vérifier le régime d'eau et faire entretenir
+                la PAC annuellement.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.10 "Pompes à Chaleur Air/Eau" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'froid': res = "👉 Incompatibilité : Les radiateurs anciens demandent 80°C, la PAC fournit 50°C. Solution : Relève chaudière ou changement radiateurs."; break;
+                case 'cycle': res = "👉 Sur-dimensionnement : Courts-cycles. Installer un ballon tampon pour augmenter l'inertie."; break;
+                case 'glace': res = "👉 Sous-dimensionnement : La PAC tourne en continu et givre. Vérifier la puissance et le dégivrage."; break;
+                case 'perf': res = "👉 Microfuite : Perte de fluide frigorigène probable. Faire intervenir un frigoriste pour recherche de fuite."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

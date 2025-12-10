@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Systèmes ITE (ETICS) en pose initiale : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Systèmes ITE (ETICS) en pose initiale</h1>
+        <p>Pathologies et diagnostic des isolations thermiques par l’extérieur</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les systèmes ETICS sont constitués de panneaux isolants en polystyrène recouverts d’un sous-enduit armé et
+            d’une finition (RPE ou hydraulique).
+            Ils assurent isolation, étanchéité et esthétique mais peuvent générer des pathologies importantes selon la
+            mise en œuvre et les conditions climatiques.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Fissurations / bombements</strong></td>
+                <td>Mauvais agencement des isolants, absence de harpage, mélange PSE blanc/gris, fixation insuffisante.
+                </td>
+                <td>Perte d’étanchéité, tuilage, déformation.</td>
+            </tr>
+            <tr>
+                <td><strong>Pelages / cloquages</strong></td>
+                <td>Absence de couche d’impression, infiltrations d’eau, défaut d’entretien des couvertines.</td>
+                <td>Décollement de la finition, infiltration.</td>
+            </tr>
+            <tr>
+                <td><strong>Décollements plaques</strong></td>
+                <td>Fixations inadaptées ou insuffisantes, pression/dépression des vents.</td>
+                <td>Arrachement, perte d’isolation.</td>
+            </tr>
+            <tr>
+                <td><strong>Revêtement hydraulique</strong></td>
+                <td>Module d’élasticité inadapté, déficit d’hydratation à l’interface isolant/enduit.</td>
+                <td>Fissuration, mauvaise adhérence.</td>
+            </tr>
+            <tr>
+                <td><strong>Infiltrations menuiseries</strong></td>
+                <td>Absence de joint, défaut de calfeutrement, siphonages bavette basse.</td>
+                <td>Entrées d’eau, déformations.</td>
+            </tr>
+            <tr>
+                <td><strong>Problèmes d’aspect</strong></td>
+                <td>Fantômes de joints, salissures biologiques, sous-enduit trop mince.</td>
+                <td>Aspect dégradé, fragilité.</td>
+            </tr>
+            <tr>
+                <td><strong>Moisissures intérieures</strong></td>
+                <td>Absence de pare-vapeur, ventilation insuffisante.</td>
+                <td>Condensation, dégradation de la qualité de l’air.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('fissure')">Fissurations / bombements</button>
+            <button class="btn" onclick="diagnostic('pelage')">Pelages / cloquages</button>
+            <button class="btn" onclick="diagnostic('decollement')">Décollements plaques</button>
+            <button class="btn" onclick="diagnostic('hydraulique')">Revêtement hydraulique</button>
+            <button class="btn" onclick="diagnostic('menuiserie')">Infiltrations menuiseries</button>
+            <button class="btn" onclick="diagnostic('aspect')">Problèmes d’aspect</button>
+            <button class="btn" onclick="diagnostic('moisissure')">Moisissures intérieures</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Utiliser des systèmes évalués (ATEc, ETE) avec DoP et suivre les DTA.</li>
+            <li>Respecter les règles de conception (RAGE, CSTB) et assurer étanchéité parfaite aux menuiseries.</li>
+            <li>Contrôler support : adhérence, planéité, fissures, joints de dilatation.</li>
+            <li>Proscrire mélange PSE gris/blanc, protéger PSE gris du soleil.</li>
+            <li>Respecter épaisseurs, temps de séchage, recouvrement des trames.</li>
+            <li>Prévoir autocontrôles et archivage photographique.</li>
+            <li>Se conformer aux règles incendie (IT 249, DTU, guides CSTB).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Mauvaise découpe isolants, absence de harpage, fixations insuffisantes,
+                étanchéité défaillante aux menuiseries.</li>
+            <li class="good">✅ Essentiel : Employer procédés évalués, respecter règles de conception/exécution, réaliser
+                autocontrôles et entretien régulier.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.08 "Systèmes ITE (ETICS) en pose initiale" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'fissure': res = "👉 Désordre : Fissurations / bombements (mauvais agencement isolants, mélange PSE, fixation insuffisante)."; break;
+                case 'pelage': res = "👉 Désordre : Pelages / cloquages (absence couche impression, infiltrations d’eau)."; break;
+                case 'decollement': res = "👉 Désordre : Décollements plaques (fixations inadaptées ou insuffisantes, pression des vents)."; break;
+                case 'hydraulique': res = "👉 Désordre : Revêtement hydraulique (module d’élasticité inadapté, déficit d’hydratation)."; break;
+                case 'menuiserie': res = "👉 Désordre : Infiltrations menuiseries (absence joint, siphonages bavette basse)."; break;
+                case 'aspect': res = "👉 Désordre : Problèmes d’aspect (fantômes de joints, salissures biologiques, sous-enduit mince)."; break;
+                case 'moisissure': res = "👉 Désordre : Moisissures intérieures (absence pare-vapeur, ventilation insuffisante).
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

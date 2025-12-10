@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Installations Photovoltaïques Surimposées : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Thème solaire : Orange/Rouge */
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #d35400;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #e67e22;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Installations Photovoltaïques Surimposées</h1>
+        <p>Raccordées au réseau : Fixations, Étanchéité et Risques électriques</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les installations photovoltaïques surimposées au bâti présentent deux familles de pathologies :</p>
+        <ul>
+            <li>❌ Défauts d’étanchéité liés aux points de fixation et traversées de toiture.</li>
+            <li>❌ Risques électriques (échauffements, arcs, incendies) dus aux câblages et connecteurs.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de problème</th>
+                <th>Problème Technique</th>
+                <th>Cause Racine</th>
+            </tr>
+            <tr>
+                <td><strong>Étanchéité</strong></td>
+                <td>Infiltrations par fixations.</td>
+                <td>Traversées mal protégées, absence de solins ou de joints adaptés.</td>
+            </tr>
+            <tr>
+                <td><strong>Structure</strong></td>
+                <td>Arrachement des modules.</td>
+                <td>Fixations sous-dimensionnées, non conformes aux charges climatiques (vent/neige).</td>
+            </tr>
+            <tr>
+                <td><strong>Électricité</strong></td>
+                <td>Arc électrique / surchauffe.</td>
+                <td>Connecteurs incompatibles, sertissage défectueux, absence de parafoudre.</td>
+            </tr>
+            <tr>
+                <td><strong>Maintenance</strong></td>
+                <td>Points chauds.</td>
+                <td>Accumulation de saletés, ombrages persistants, fissuration des cellules.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('fixation')">Fixations desserrées / infiltrations</button>
+            <button class="btn" onclick="diagnostic('arrachement')">Modules déplacés par le vent</button>
+            <button class="btn" onclick="diagnostic('arc')">Arc électrique / échauffement</button>
+            <button class="btn" onclick="diagnostic('ombrage')">Ombrage / points chauds</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Fixations :</strong> Utiliser des systèmes validés par Avis Technique, adaptés aux charges
+                climatiques.</li>
+            <li><strong>Étanchéité :</strong> Poser solins, joints et écrans sous-toiture pour sécuriser les traversées.
+            </li>
+            <li><strong>Électricité :</strong> Respecter le guide UTE C15-712-1, assurer l’équipotentialité et installer
+                des parafoudres.</li>
+            <li><strong>Ventilation :</strong> Prévoir ventilation sous les modules pour limiter surchauffes.</li>
+            <li><strong>Maintenance :</strong> Nettoyage régulier, contrôle des câbles et connecteurs par personnel
+                qualifié.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Fixations non conformes, absence de solins, connecteurs incompatibles,
+                ombrages persistants.</li>
+            <li class="good">✅ Essentiel : Respecter Avis Techniques, sécuriser les traversées de toiture, assurer
+                ventilation et maintenance régulière.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.14 "Installations photovoltaïques surimposées au bâti" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'fixation': res = "👉 Infiltration : Vérifier traversées et joints. Reprendre étanchéité avec solins adaptés."; break;
+                case 'arrachement': res = "👉 Structure : Fixations sous-dimensionnées. Revoir dimensionnement selon charges climatiques."; break;
+                case 'arc': res = "👉 Risque électrique : Arc dû à connecteurs défectueux. Remplacer et contrôler le sertissage."; break;
+                case 'ombrage': res = "👉 Points chauds : Ombrages persistants ou saletés. Nettoyer et revoir implantation."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

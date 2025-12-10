@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Décollement des peintures de plafonds neufs en béton : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7f8c8d, #95a5a6);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #7f8c8d;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #7f8c8d;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #5d6d6f;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Décollement des peintures de plafonds neufs en béton</h1>
+        <p>Aménagements intérieurs : Défauts d’adhérence et désordres liés aux supports</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les peintures appliquées sur plafonds neufs en béton présentent fréquemment :</p>
+        <ul>
+            <li>❌ Cloques ou bulles en surface.</li>
+            <li>❌ Décollement par plaques.</li>
+            <li>❌ Mauvaise adhérence sur support brut.</li>
+            <li>❌ Dégradations esthétiques et fonctionnelles.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Absence de préparation.</td>
+                <td>Support brut non dépoussiéré, laitance de béton non éliminée.</td>
+            </tr>
+            <tr>
+                <td><strong>Produit</strong></td>
+                <td>Peinture inadaptée.</td>
+                <td>Produit non conforme au support minéral.</td>
+            </tr>
+            <tr>
+                <td><strong>Application</strong></td>
+                <td>Décollement / cloquage.</td>
+                <td>Conditions climatiques défavorables, absence de primaire d’accrochage.</td>
+            </tr>
+            <tr>
+                <td><strong>Humidité</strong></td>
+                <td>Fissuration / cloques.</td>
+                <td>Support humide, condensation ou infiltration.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support brut non préparé</button>
+            <button class="btn" onclick="diagnostic('produit')">Peinture inadaptée</button>
+            <button class="btn" onclick="diagnostic('application')">Cloques / décollement</button>
+            <button class="btn" onclick="diagnostic('humidite')">Humidité du support</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Support :</strong> Nettoyer, sécher et préparer soigneusement, éliminer laitance de béton.</li>
+            <li><strong>Produit :</strong> Choisir peinture adaptée aux supports minéraux, prévoir primaire
+                d’accrochage.</li>
+            <li><strong>Application :</strong> Respecter conditions de température et hygrométrie, appliquer en couches
+                régulières.</li>
+            <li><strong>Humidité :</strong> Vérifier séchage complet du béton avant application.</li>
+            <li><strong>Normes :</strong> Respecter prescriptions techniques et DTU relatifs aux revêtements de sol et
+                murs.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Appliquer sur support brut humide, utiliser peinture inadaptée, négliger
+                primaire d’accrochage.</li>
+            <li class="good">✅ Essentiel : Préparer le support, choisir produit adapté, respecter conditions de mise en
+                œuvre.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.09 "Décollement des peintures de plafonds neufs en béton"
+        (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support brut non préparé : dépoussiérer, éliminer laitance, appliquer primaire."; break;
+                case 'produit': res = "👉 Produit inadapté : choisir peinture conforme aux supports minéraux."; break;
+                case 'application': res = "👉 Application défectueuse : respecter conditions climatiques et appliquer en couches régulières."; break;
+                case 'humidite': res = "👉 Support humide : attendre séchage complet avant mise en peinture."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

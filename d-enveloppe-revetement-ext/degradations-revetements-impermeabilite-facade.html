@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dégradations des revêtements d’imperméabilité de façade : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Dégradations des revêtements d’imperméabilité de façade</h1>
+        <p>Pathologies et diagnostic des systèmes NF DTU 42.1</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les dégradations des revêtements organiques d’imperméabilité se classent en trois groupes :</p>
+        <ul>
+            <li>Dommages esthétiques : encrassement, salissures, traces de ruissellement.</li>
+            <li>Dommages mécaniques : fissuration, cloquage, décollement.</li>
+            <li>Dommages liés à une prescription erronée : condensation intérieure, point de rosée déplacé.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Esthétiques</strong></td>
+                <td>Anciennes résines thermoplastiques, pollution fixée, bandes marouflées visibles.</td>
+                <td>Traces noires, irrégularités en lumière rasante.</td>
+            </tr>
+            <tr>
+                <td><strong>Mécaniques</strong></td>
+                <td>Fissures non traitées, support humide, absence de protection en tête de mur.</td>
+                <td>Fissuration, cloquage, décollement généralisé.</td>
+            </tr>
+            <tr>
+                <td><strong>Prescription erronée</strong></td>
+                <td>Application sur façade mal isolée/ventilée, support fissuré.</td>
+                <td>Condensation intérieure, moisissures, déplacement du point de rosée.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('esthetique')">Esthétiques</button>
+            <button class="btn" onclick="diagnostic('mecanique')">Mécaniques</button>
+            <button class="btn" onclick="diagnostic('prescription')">Prescription erronée</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Reconnaître le support et anciens revêtements avant toute intervention.</li>
+            <li>Préparer correctement le support et choisir le système adapté (I1 à I4 selon fissures).</li>
+            <li>Respecter le nombre de couches et épaisseurs prescrites.</li>
+            <li>Appliquer sur support sec, dans des conditions atmosphériques favorables.</li>
+            <li>Protéger les arrêts de revêtement pour éviter passages d’eau.</li>
+            <li>Entretenir régulièrement : enlever mousses, réparer détériorations, vérifier protections.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Application sur support humide ou fissuré, prescription inadaptée, absence de
+                protection en tête.</li>
+            <li class="good">✅ Essentiel : Bien diagnostiquer le support, respecter DTU 42.1, dimensionner correctement
+                le film et assurer entretien.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.07 "Dégradations des revêtements d’imperméabilité de façade"
+        (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'esthetique': res = "👉 Désordre : Esthétiques (salissures, traces de ruissellement, pollution fixée)."; break;
+                case 'mecanique': res = "👉 Désordre : Mécaniques (fissuration, cloquage, décollement liés au support ou humidité)."; break;
+                case 'prescription': res = "👉 Désordre : Prescription erronée (condensation intérieure, point de rosée déplacé)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

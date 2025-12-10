@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Infiltrations Menuiseries Extérieures : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Infiltrations Menuiseries Extérieures</h1>
+        <p>Pathologies et diagnostic des liaisons menuiserie / gros œuvre</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les infiltrations d’eau provoquent gonflement des enduits, dégradation des peintures, papiers peints et
+            apparition de moisissures. Elles affectent aussi les ouvrages sensibles proches des fenêtres (prises
+            électriques, isolants, plinthes, etc.).</p>
+        <p>La pathologie touche tous types de menuiseries (bois, métal, PVC) et dépend fortement des conditions
+            climatiques, de l’exposition de la façade et de la hauteur de la baie.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Exemples</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Maçonnerie irrégulière</strong></td>
+                <td>Faux-aplomb, défaut de parallélisme, appui non plan ou réalisé après la menuiserie.</td>
+                <td>Impossibilité de poser correctement les joints comprimés.</td>
+            </tr>
+            <tr>
+                <td><strong>Malfaçons de pose</strong></td>
+                <td>Cordon/mastic inadapté, produits non conformes, compression irrégulière, nettoyage insuffisant.</td>
+                <td>Joint inefficace, infiltrations d’air et d’eau.</td>
+            </tr>
+            <tr>
+                <td><strong>Fixation défectueuse</strong></td>
+                <td>Instabilité de la menuiserie, rupture des joints, déplacement des cordons.</td>
+                <td>Pénétration d’eau et d’air.</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut de la menuiserie</strong></td>
+                <td>Assemblage traverse/montant, drainage obturé, défaut du bâti/ouvrant.</td>
+                <td>Infiltrations indépendantes de la jonction avec la maçonnerie.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif (Quelle origine ?)</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le problème constaté ?</p>
+            <button class="btn" onclick="diagnostic('maconnerie')">Maçonnerie irrégulière</button>
+            <button class="btn" onclick="diagnostic('pose')">Malfaçon de pose</button>
+            <button class="btn" onclick="diagnostic('fixation')">Fixation défectueuse</button>
+            <button class="btn" onclick="diagnostic('menuiserie')">Défaut de la menuiserie</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Vérifier la compatibilité et la qualité des mastics (dimensions, adhésivité, normes NF EN ISO 11600).</li>
+            <li>Soigner la pose des fonds de joints et raccordements entre traverse basse et montants.</li>
+            <li>Respecter les tolérances d’exécution (planéité, parallélisme, épaisseur minimale).</li>
+            <li>Privilégier la pose sur précadre inséré au coulage pour ouvrages en béton armé.</li>
+            <li>Éviter les jalousies en façade exposée ou prévoir une protection (auvent, débord de toiture).</li>
+            <li>Entretenir régulièrement : réglages, contrôle des joints, état du mécanisme.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Absence de coordination entre corps d’état, réservations inadaptées, joints non comprimés.</li>
+            <li class="good">✅ Essentiel : Soigner les points sensibles (fonds de joint, mastics, planéité) et organiser
+                l’acceptation des ouvrages avant la pose.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.01 "Infiltrations par les liaisons menuiserie extérieure / gros œuvre" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'maconnerie': res = "👉 Cause : Maçonnerie irrégulière (faux-aplomb, défaut de parallélisme)."; break;
+                case 'pose': res = "👉 Cause : Malfaçon de pose (mastic ou cordon inadapté, compression irrégulière)."; break;
+                case 'fixation': res = "👉 Cause : Fixation défectueuse (instabilité, rupture des joints)."; break;
+                case 'menuiserie': res = "👉 Cause : Défaut de la menuiserie elle-même (assemblage, drainage obturé)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Corrosion et embouage des circuits de chauffage : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Corrosion et embouage des circuits de chauffage</h1>
+        <p>Pathologies et diagnostic des réseaux de chauffage</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>La qualité de l’eau circulant dans un système de chauffage est essentielle.
+            L’embouage et l’entartrage entraînent obstructions, corrosion des composants et baisse de rendement
+            énergétique.
+            Les radiateurs et chaudières peuvent subir surchauffes locales, dépôts et fuites.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Eau de mauvaise qualité</strong></td>
+                <td>pH, dureté, conductivité, chlorures, sulfates, particules abrasives.</td>
+                <td>Précipitations minérales, dépôts, corrosion.</td>
+            </tr>
+            <tr>
+                <td><strong>Absence de rinçage</strong></td>
+                <td>Résidus de calamine et déchets de chantier.</td>
+                <td>Formation de boues, obstructions.</td>
+            </tr>
+            <tr>
+                <td><strong>Corrosion</strong></td>
+                <td>Oxygène dissous, appoints d’eau fréquents, défaut vase d’expansion.</td>
+                <td>Oxydes insolubles, dépôts, perforations.</td>
+            </tr>
+            <tr>
+                <td><strong>Perméabilité tubes PER</strong></td>
+                <td>Entrées d’oxygène par parois plastiques.</td>
+                <td>Formation de boues.</td>
+            </tr>
+            <tr>
+                <td><strong>Contacts de métaux incompatibles</strong></td>
+                <td>Cuivre/laiton avec aluminium (proscrits par DTU 65.10).</td>
+                <td>Corrosion accélérée.</td>
+            </tr>
+            <tr>
+                <td><strong>Bactéries</strong></td>
+                <td>Ferrobactéries thermorésistantes dans circuits chauds.</td>
+                <td>Aggravation corrosion.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel phénomène est constaté ?</p>
+            <button class="btn" onclick="diagnostic('eau')">Eau de mauvaise qualité</button>
+            <button class="btn" onclick="diagnostic('rinçage')">Absence de rinçage</button>
+            <button class="btn" onclick="diagnostic('corrosion')">Corrosion</button>
+            <button class="btn" onclick="diagnostic('per')">Perméabilité tubes PER</button>
+            <button class="btn" onclick="diagnostic('metaux')">Contacts de métaux incompatibles</button>
+            <button class="btn" onclick="diagnostic('bacteries')">Bactéries</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Nettoyer et rincer le circuit avant mise en service.</li>
+            <li>Employer tubes avec barrière à oxygène et appliquer peintures anticorrosion.</li>
+            <li>Ne jamais associer métaux différents.</li>
+            <li>Utiliser eau adoucie ou désionisée pour réduire conductivité.</li>
+            <li>Installer pots à boues, filtres ou appareils cycloniques pour éliminer particules.</li>
+            <li>Mettre compteur volumétrique sur eau d’appoint pour suivi.</li>
+            <li>Employer inhibiteurs de corrosion et séquestrants en traitement curatif.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Eau non traitée, absence de rinçage, métaux incompatibles, appoints fréquents.
+            </li>
+            <li class="good">✅ Essentiel : Nettoyer/rincer circuits, traiter eau, employer matériaux conformes DTU 65.10
+                et 60.5.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.03 "Corrosion et embouage des circuits de chauffage" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'eau': res = "👉 Eau de mauvaise qualité : pH, dureté, conductivité, chlorures/sulfates."; break;
+                case 'rinçage': res = "👉 Absence de rinçage : résidus de calamine et déchets de chantier."; break;
+                case 'corrosion': res = "👉 Corrosion : oxygène dissous, appoints fréquents, défaut vase d’expansion."; break;
+                case 'per': res = "👉 Perméabilité tubes PER : entrées d’oxygène, formation de boues."; break;
+                case 'metaux': res = "👉 Contacts de métaux incompatibles : cuivre/laiton avec aluminium, corrosion accélérée."; break;
+                case 'bacteries': res = "👉 Bactéries : ferrobactéries thermorésistantes aggravant la corrosion."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

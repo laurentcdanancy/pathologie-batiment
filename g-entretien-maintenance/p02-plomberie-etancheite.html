@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Plomberie – Défauts d’étanchéité et infiltrations : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #16a085, #1abc9c);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #16a085;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #16a085;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #0e6655;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Défauts d’étanchéité en plomberie</h1>
+        <p>Plomberie : Infiltrations, fuites et impacts sur le bâtiment</p>
+    </header>
+
+    <section>
+        <h2>I. Le constat</h2>
+        <p>Les défauts d’étanchéité en plomberie provoquent :</p>
+        <ul>
+            <li>❌ Fuites visibles au niveau des raccords et appareils sanitaires.</li>
+            <li>❌ Infiltrations dans les cloisons et planchers.</li>
+            <li>❌ Dégradations des finitions (peinture, plâtre, revêtements).</li>
+            <li>❌ Risques de corrosion et de développement de moisissures.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Raccords</strong></td>
+                <td>Fuites aux jonctions</td>
+                <td>Joints mal posés, serrage insuffisant ou excessif</td>
+            </tr>
+            <tr>
+                <td><strong>Canalisations</strong></td>
+                <td>Infiltrations</td>
+                <td>Absence de traitement étanchéité traversées, corrosion des tuyaux</td>
+            </tr>
+            <tr>
+                <td><strong>Appareils sanitaires</strong></td>
+                <td>Fuites périphériques</td>
+                <td>Joint d’adossement absent ou dégradé</td>
+            </tr>
+            <tr>
+                <td><strong>Évacuation</strong></td>
+                <td>Refoulement / fuite</td>
+                <td>Test insuffisant à la mise en service, siphon mal raccordé</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('raccord')">Fuite sur raccord</button>
+            <button class="btn" onclick="diagnostic('canalisation')">Infiltration canalisation</button>
+            <button class="btn" onclick="diagnostic('sanitaire')">Fuite appareil sanitaire</button>
+            <button class="btn" onclick="diagnostic('evacuation')">Problème évacuation</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & prévention</h2>
+        <ul>
+            <li><strong>Raccords :</strong> Employer joints adaptés, respecter couples de serrage.</li>
+            <li><strong>Canalisations :</strong> Traiter traversées avec manchons étanches, protéger contre corrosion.
+            </li>
+            <li><strong>Appareils sanitaires :</strong> Réaliser double joint (plombier + carreleur), entretien
+                régulier.</li>
+            <li><strong>Évacuation :</strong> Tester siphons et évacuations à la mise en service.</li>
+            <li><strong>Contrôles :</strong> Vérifier étanchéité avant finitions, autocontrôle par corps d’état.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Poser sans joints adaptés, négliger traversées et évacuations.</li>
+            <li class="good">✅ Essentiel : Contrôler étanchéité dès la pose, respecter DTU plomberie sanitaire.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique Plomberie – Défauts d’étanchéité
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'raccord': res = "👉 Raccord : vérifier joints et serrage, reprendre étanchéité."; break;
+                case 'canalisation': res = "👉 Canalisation : traiter traversées, protéger contre corrosion."; break;
+                case 'sanitaire': res = "👉 Sanitaire : réaliser double joint, entretenir régulièrement."; break;
+                case 'evacuation': res = "👉 Évacuation : tester siphons et évacuations à la mise en service."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

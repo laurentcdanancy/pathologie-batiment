@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Effondrement Toitures Légères : Accumulation d'Eau</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Effondrement des couvertures légères</h1>
+        <p>Le risque mortel de la stagnation d'eau pluviale (effet de flaque)</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les toitures à faible pente en bacs acier (bâtiments industriels/commerciaux) sont flexibles. Toute
+            stagnation d'eau entraîne une déformation qui, à son tour, attire plus d'eau.</p>
+        <p><strong>C'est un phénomène "itératif et irréversible" :</strong> Flaque → Poids → Déformation → Flaque plus
+            grosse → Ruine de la structure.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes d'Effondrement</h2>
+        <table>
+            <tr>
+                <th>Cause</th>
+                <th>Explication</th>
+                <th>Facteur aggravant</th>
+            </tr>
+            <tr>
+                <td><strong>Évacuation insuffisante</strong></td>
+                <td>Calcul théorique erroné (ne prend pas en compte les obstacles) ou limitations de surface dépassées.
+                </td>
+                <td>Orages violents > 3 litres/min/m².</td>
+            </tr>
+            <tr>
+                <td><strong>Absence de Trop-Plein</strong></td>
+                <td>Si la descente principale se bouche, l'eau monte et s'accumule sans issue.</td>
+                <td>Absence d'alerte visuelle (débordement).</td>
+            </tr>
+            <tr>
+                <td><strong>Défaut d'Entretien</strong></td>
+                <td>Feuilles, sacs plastiques, ballons qui bouchent les crapaudines ou les avaloirs.</td>
+                <td>Toiture inaccessible ou négligée par le propriétaire.</td>
+            </tr>
+            <tr>
+                <td><strong>Systèmes Siphoïdes</strong></td>
+                <td>Systèmes à dépression (petits diamètres) très performants en théorie mais sensibles à l'obstruction.
+                </td>
+                <td>Technique non traditionnelle (Avis Technique) souvent mal entretenue.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Situation :</strong> Quel est l'état de la toiture ?</p>
+            <button class="btn" onclick="diagnostic('flaque')">Flaque d'eau visible</button>
+            <button class="btn" onclick="diagnostic('bouchon')">Avaloir bouché (Feuilles/Sac)</button>
+            <button class="btn" onclick="diagnostic('calcul')">Pas de trop-plein</button>
+            <button class="btn" onclick="diagnostic('siphoid')">Système Siphoïde</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+
+        <h3>1. Conception et Calcul</h3>
+        <ul>
+            <li>Respecter le <strong>DTU 43.3</strong> (Mise en œuvre) et le <strong>DTU 60.11</strong> (Calcul
+                évacuation).</li>
+            <li>Vérifier la flèche de la structure sous accumulation d'eau (si pas de trop-plein).</li>
+            <li>Prévoir systématiquement des <strong>trop-pleins</strong> (surverses) visibles : ils servent d'alarme en
+                cas d'engorgement.</li>
+        </ul>
+
+        <h3>2. Entretien (Obligation légale)</h3>
+        <ul>
+            <li>Le maître d'ouvrage a l'obligation d'entretenir sa toiture.</li>
+            <li>Nettoyage régulier des crapaudines et des chéneaux (feuilles, déchets).</li>
+            <li>Vérification que les garde-grèves ne sont pas trop petits (risque d'enfoncement dans le tube).</li>
+        </ul>
+
+        <h3>3. Systèmes Siphoïdes</h3>
+        <ul>
+            <li class="danger">Attention : Ces systèmes ne tolèrent aucun défaut d'entretien. Ils doivent faire l'objet
+                d'un contrat de maintenance spécifique et d'une validation par l'assureur (C2P).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger Mortel : Laisser une flaque s'agrandir sur un bac acier. La charge augmente de
+                façon exponentielle jusqu'à la rupture brutale.</li>
+            <li class="good">✅ Sécurité : Installer des trop-pleins (gueules de loup) traversant l'acrotère. Si de l'eau
+                en sort, c'est que l'évacuation principale est bouchée = Intervention immédiate !</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.10 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'flaque': res = "👉 Danger immédiat : Phénomène irréversible engagé. Déboucher d'urgence ou étayer."; break;
+                case 'bouchon': res = "👉 Cause n°1 des sinistres : Un simple sac plastique peut faire écrouler un bâtiment. Nettoyer !"; break;
+                case 'calcul': res = "👉 Conception dangereuse : Sans trop-plein, la structure doit être calculée pour supporter une piscine (très lourd)."; break;
+                case 'siphoid': res = "👉 Vigilance : Système pointu nécessitant un entretien rigoureux. Vérifier le contrat de maintenance."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Structures à risques multiples : Vérandas – Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Structures à risques multiples : Vérandas</h1>
+        <p>Pathologies et diagnostic des vérandas</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les vérandas associent plusieurs matériaux et présentent des pathologies variées : instabilité du dallage ou
+            des fondations, défauts d’étanchéité à l’air et à l’eau, condensation, déformation ou casse des éléments de
+            remplissage, infiltrations aux liaisons avec le bâtiment existant.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Instabilité du support</strong></td>
+                <td>Absence ou insuffisance de fondations, dallage non conforme, absence de désolidarisation.</td>
+                <td>Mouvements structurels, fissurations.</td>
+            </tr>
+            <tr>
+                <td><strong>Aluminium</strong></td>
+                <td>Forte conductivité thermique, assemblages imparfaits des profilés.</td>
+                <td>Condensation, infiltrations.</td>
+            </tr>
+            <tr>
+                <td><strong>Bois</strong></td>
+                <td>Retrait, mise en œuvre imparfaite, absence d’entretien.</td>
+                <td>Déformation, pourrissement en pied de poteaux.</td>
+            </tr>
+            <tr>
+                <td><strong>Matériaux de remplissage</strong></td>
+                <td>Mauvais drainage des feuillures, coefficients de dilatation différents.</td>
+                <td>Embuage, déformations, casses, infiltrations.</td>
+            </tr>
+            <tr>
+                <td><strong>Liaisons bâtiment existant</strong></td>
+                <td>Recouvrement insuffisant, solins mal réalisés, absence de joints d’étanchéité.</td>
+                <td>Infiltrations, désordres aux jonctions.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('support')">Instabilité du support</button>
+            <button class="btn" onclick="diagnostic('alu')">Aluminium</button>
+            <button class="btn" onclick="diagnostic('bois')">Bois</button>
+            <button class="btn" onclick="diagnostic('remplissage')">Matériaux de remplissage</button>
+            <button class="btn" onclick="diagnostic('liaison')">Liaisons bâtiment existant</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Respecter NF DTU 13.3 (dallages) et DTU 13.11 (fondations superficielles).</li>
+            <li>Appliquer NF DTU 36.5 pour menuiseries métalliques et NF DTU 39 pour vitrages.</li>
+            <li>Utiliser profilés aluminium à rupture de pont thermique.</li>
+            <li>Tenir compte des coefficients de dilatation des matériaux de synthèse.</li>
+            <li>Protéger et entretenir les éléments bois.</li>
+            <li>Soigner toutes les jonctions entre matériaux différents.</li>
+            <li>Assurer ventilation pour limiter condensation.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Véranda sur terrasse instable, absence de joints d’étanchéité, assemblages
+                imparfaits.</li>
+            <li class="good">✅ Essentiel : Réaliser fondations conformes, respecter DTU, utiliser matériaux adaptés et
+                entretenir régulièrement.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.13 "Structures à risques multiples : Vérandas" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Désordre : Instabilité du support (fondations insuffisantes, dallage non conforme)."; break;
+                case 'alu': res = "👉 Désordre : Aluminium (forte conductivité thermique, assemblages imparfaits)."; break;
+                case 'bois': res = "👉 Désordre : Bois (retrait, mise en œuvre imparfaite, absence d’entretien)."; break;
+                case 'remplissage': res = "👉 Désordre : Matériaux de remplissage (mauvais drainage, dilatations différentielles)."; break;
+                case 'liaison': res = "👉 Désordre : Liaisons bâtiment existant (recouvrement insuffisant, solins mal réalisés, absence de joints)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

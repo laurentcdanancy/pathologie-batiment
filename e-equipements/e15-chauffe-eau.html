@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chauffe-Eau Solaires Individuels : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            /* Thème solaire thermique : Rouge/Jaune */
+            background: linear-gradient(135deg, #e74c3c, #f1c40f);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #e74c3c;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #e74c3c;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Chauffe-Eau Solaires Individuels</h1>
+        <p>Désordres fréquents : Fuites, Surchauffes et Mauvais dimensionnement</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les chauffe-eau solaires individuels (CESI) présentent plusieurs désordres récurrents :</p>
+        <ul>
+            <li>❌ Fuites au niveau des capteurs ou des liaisons hydrauliques.</li>
+            <li>❌ Surchauffes entraînant dégradations des fluides caloporteurs.</li>
+            <li>❌ Mauvais dimensionnement du ballon ou des capteurs.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de problème</th>
+                <th>Problème Technique</th>
+                <th>Cause Racine</th>
+            </tr>
+            <tr>
+                <td><strong>Hydraulique</strong></td>
+                <td>Fuites sur liaisons ou capteurs.</td>
+                <td>Joints défectueux, absence de purge, dilatations thermiques mal gérées.</td>
+            </tr>
+            <tr>
+                <td><strong>Thermique</strong></td>
+                <td>Surchauffe du fluide caloporteur.</td>
+                <td>Absence de régulation, ballon trop petit, stagnation estivale.</td>
+            </tr>
+            <tr>
+                <td><strong>Dimensionnement</strong></td>
+                <td>Manque de performance.</td>
+                <td>Surface de capteurs insuffisante ou ballon mal dimensionné par rapport aux besoins.</td>
+            </tr>
+            <tr>
+                <td><strong>Maintenance</strong></td>
+                <td>Dégradation prématurée.</td>
+                <td>Absence d’entretien, contrôle du fluide et des organes de sécurité non réalisés.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('fuite')">Fuite sur capteur ou liaison</button>
+            <button class="btn" onclick="diagnostic('surchauffe')">Surchauffe estivale</button>
+            <button class="btn" onclick="diagnostic('dimension')">Ballon trop petit</button>
+            <button class="btn" onclick="diagnostic('entretien')">Absence d’entretien</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Étanchéité :</strong> Vérifier joints et raccords, prévoir purge et soupapes de sécurité.</li>
+            <li><strong>Dimensionnement :</strong> Adapter surface des capteurs et volume du ballon aux besoins réels.
+            </li>
+            <li><strong>Régulation :</strong> Installer dispositifs anti-surchauffe et régulation automatique.</li>
+            <li><strong>Maintenance :</strong> Contrôle annuel du fluide caloporteur, nettoyage des capteurs et
+                vérification des organes de sécurité.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Ballon sous-dimensionné, absence de régulation, joints non adaptés.</li>
+            <li class="good">✅ Essentiel : Dimensionner correctement, réguler la température et assurer un entretien
+                régulier.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.15 "Chauffe-eau solaires individuels" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'fuite': res = "👉 Fuite : Vérifier joints et raccords, prévoir purge et remplacement si nécessaire."; break;
+                case 'surchauffe': res = "👉 Surchauffe : Fluide caloporteur dégradé. Installer régulation et soupape de sécurité."; break;
+                case 'dimension': res = "👉 Dimensionnement : Ballon trop petit. Adapter volume aux besoins et surface des capteurs."; break;
+                case 'entretien': res = "👉 Maintenance : Fluide et organes non contrôlés. Prévoir entretien annuel par professionnel."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

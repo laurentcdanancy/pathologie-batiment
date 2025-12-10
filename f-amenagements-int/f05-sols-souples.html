@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Décollement des revêtements de sols souples : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8e44ad, #9b59b6);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #8e44ad;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #8e44ad;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #6c3483;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Décollement des revêtements de sols souples</h1>
+        <p>Aménagements intérieurs : Défauts d’adhérence et désordres liés aux supports</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les revêtements de sols souples collés présentent fréquemment :</p>
+        <ul>
+            <li>❌ Décollement du revêtement.</li>
+            <li>❌ Cloques ou soulèvements localisés.</li>
+            <li>❌ Dégradations esthétiques et fonctionnelles.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Manque de préparation / humidité.</td>
+                <td>Support mal séché, absence de ragréage, humidité résiduelle.</td>
+            </tr>
+            <tr>
+                <td><strong>Colle</strong></td>
+                <td>Adhérence insuffisante.</td>
+                <td>Colle inadaptée au support ou mal appliquée.</td>
+            </tr>
+            <tr>
+                <td><strong>Conditions</strong></td>
+                <td>Décollement généralisé.</td>
+                <td>Pose réalisée en ambiance trop humide ou froide.</td>
+            </tr>
+            <tr>
+                <td><strong>Charges</strong></td>
+                <td>Cloques et soulèvements.</td>
+                <td>Charges lourdes, chocs mécaniques, mobilier roulant.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support humide / irrégulier</button>
+            <button class="btn" onclick="diagnostic('colle')">Colle inadaptée</button>
+            <button class="btn" onclick="diagnostic('conditions')">Pose en mauvaise condition</button>
+            <button class="btn" onclick="diagnostic('charges')">Soulèvements sous charges</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Support :</strong> Vérifier planéité et séchage complet, réaliser ragréage si nécessaire.</li>
+            <li><strong>Colle :</strong> Employer colles adaptées au type de revêtement et au support.</li>
+            <li><strong>Conditions :</strong> Respecter conditions de température et hygrométrie lors de la pose.</li>
+            <li><strong>Pose :</strong> Suivre prescriptions du NF DTU 53.2 pour sols souples collés.</li>
+            <li><strong>Entretien :</strong> Contrôler régulièrement l’état du revêtement et des joints périphériques.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Poser sur support humide, utiliser colle inadaptée, négliger conditions de
+                pose.</li>
+            <li class="good">✅ Essentiel : Préparer soigneusement le support, respecter DTU, choisir colle adaptée et
+                conditions correctes.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.05 "Décollement des revêtements de sols souples collés"
+        (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support humide ou irrégulier : sécher et ragréer avant pose."; break;
+                case 'colle': res = "👉 Colle inadaptée : choisir colle conforme DTU 53.2."; break;
+                case 'conditions': res = "👉 Mauvaises conditions : respecter température et hygrométrie lors de la pose."; break;
+                case 'charges': res = "👉 Soulèvements : éviter charges lourdes et protéger zones sensibles."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

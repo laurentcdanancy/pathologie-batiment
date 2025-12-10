@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres après reprise de façades en plâtre : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres après reprise de façades en plâtre</h1>
+        <p>Pathologies et diagnostic des ravalements plâtre « type parisien »</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les reprises complètes au mortier de plâtre génèrent peu de désordres. En revanche, les finitions de type
+            peinture sont souvent affectées de cloquages, décollements et fissurations.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Reprise complète</strong></td>
+                <td>Mortier plâtre/sable/chaux non conforme (absence ou dosage insuffisant de chaux).</td>
+                <td>Dégradation par ruissellement, perte de tenue.</td>
+            </tr>
+            <tr>
+                <td><strong>Reprise partielle</strong></td>
+                <td>Films minces rigides (pliolite, acrylique, chaux), plâtre pur en réparation.</td>
+                <td>Fissurations périphériques, écaillage rapide par transfert de vapeur.</td>
+            </tr>
+            <tr>
+                <td><strong>Revêtements d’imperméabilité</strong></td>
+                <td>Souplesse absorbant fissures, mais faible perméabilité à la vapeur.</td>
+                <td>Cloquages, condensation derrière le film.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('complet')">Reprise complète</button>
+            <button class="btn" onclick="diagnostic('partiel')">Reprise partielle</button>
+            <button class="btn" onclick="diagnostic('revêtement')">Revêtement d’imperméabilité</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Réaliser un diagnostic préalable adapté à la nature et l’état du support.</li>
+            <li>Protéger contre les ruissellements : bandeaux saillants recouverts de zinc avec goutte d’eau.</li>
+            <li>Choisir un revêtement d’imperméabilité avec classement EVWA adapté et perméabilité vapeur V2 minimum.
+            </li>
+            <li>Tenir compte du point de rosée lors d’une isolation thermique.</li>
+            <li>Se prémunir contre les remontées capillaires.</li>
+            <li>Revoir l’étanchéité horizontale des balcons lors du ravalement.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Reprises partielles en plâtre pur, films minces rigides, absence de diagnostic
+                du support.</li>
+            <li class="good">✅ Essentiel : Respecter DTU 26.1 et 42.1, choisir revêtements adaptés, protéger les façades
+                contre ruissellements et condensation.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche D.06 "Désordres après reprise de façades en plâtre" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'complet': res = "👉 Désordre : Reprise complète (mortier plâtre/sable/chaux non conforme)."; break;
+                case 'partiel': res = "👉 Désordre : Reprise partielle (films minces rigides, plâtre pur en réparation)."; break;
+                case 'revêtement': res = "👉 Désordre : Revêtement d’imperméabilité (cloquages, condensation derrière le film)."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

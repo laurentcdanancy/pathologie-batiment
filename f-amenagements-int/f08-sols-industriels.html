@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres des sols industriels : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #2c3e50;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #1a252f;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres des sols industriels</h1>
+        <p>Aménagements intérieurs : Fissurations, décollements et usures prématurées</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les sols industriels présentent fréquemment :</p>
+        <ul>
+            <li>❌ Fissurations en surface.</li>
+            <li>❌ Décollement des revêtements.</li>
+            <li>❌ Cloques ou soulèvements localisés.</li>
+            <li>❌ Usure prématurée sous charges lourdes.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Fissuration / décollement.</td>
+                <td>Support mal préparé, humidité résiduelle, absence de ragréage.</td>
+            </tr>
+            <tr>
+                <td><strong>Produit</strong></td>
+                <td>Inadaptation du revêtement.</td>
+                <td>Produit non conforme aux contraintes industrielles (charges, abrasion, chimie).</td>
+            </tr>
+            <tr>
+                <td><strong>Application</strong></td>
+                <td>Cloques / mauvaise adhérence.</td>
+                <td>Conditions climatiques défavorables, absence de primaire d’accrochage.</td>
+            </tr>
+            <tr>
+                <td><strong>Exploitation</strong></td>
+                <td>Usure rapide.</td>
+                <td>Charges lourdes, chariots roulants, produits chimiques agressifs.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support fissuré / humide</button>
+            <button class="btn" onclick="diagnostic('produit')">Revêtement inadapté</button>
+            <button class="btn" onclick="diagnostic('application')">Cloques / décollement</button>
+            <button class="btn" onclick="diagnostic('exploitation')">Usure sous charges lourdes</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Support :</strong> Vérifier planéité et séchage complet, réaliser ragréage si nécessaire.</li>
+            <li><strong>Produit :</strong> Employer revêtements adaptés aux contraintes industrielles (charges,
+                abrasion, chimie).</li>
+            <li><strong>Application :</strong> Respecter conditions de température et hygrométrie, appliquer primaire
+                d’accrochage.</li>
+            <li><strong>Exploitation :</strong> Prévoir protections mécaniques, entretenir régulièrement le sol.</li>
+            <li><strong>Normes :</strong> Respecter prescriptions techniques et DTU relatifs aux revêtements de sol.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Poser sur support humide, utiliser produit inadapté, négliger conditions de
+                pose.</li>
+            <li class="good">✅ Essentiel : Préparer le support, choisir produit adapté, respecter conditions de mise en
+                œuvre et contraintes industrielles.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.08 "Désordres des sols industriels" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support fissuré ou humide : sécher, ragréer et préparer soigneusement."; break;
+                case 'produit': res = "👉 Produit inadapté : choisir revêtement conforme aux contraintes industrielles."; break;
+                case 'application': res = "👉 Application défectueuse : respecter conditions climatiques et appliquer primaire."; break;
+                case 'exploitation': res = "👉 Usure rapide : prévoir protections mécaniques et entretien régulier."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

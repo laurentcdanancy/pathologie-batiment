@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Transformation de Charpente : Aménagement de Combles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Transformation de Charpente (Fermette)</h1>
+        <p>Aménagement de combles : Intervention lourde à haut risque</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Transformer une charpente industrielle (en W) pour rendre les combles habitables n'est pas un simple
+            bricolage. C'est une modification structurelle majeure qui modifie la descente de charge.</p>
+        <p><strong>Risques graves :</strong> Déformations irréversibles, fissuration des plafonds du RDC, voire
+            effondrement complet du toit ou du plancher créé.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes de Sinistres</h2>
+        <table>
+            <tr>
+                <th>Phase</th>
+                <th>Erreur technique</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Conception</strong></td>
+                <td>Absence de calcul de charges (fondations, murs, nouveau plancher).</td>
+                <td>Tassement de la maison ou fissuration des murs porteurs sous le poids ajouté.</td>
+            </tr>
+            <tr>
+                <td><strong>Exécution</strong></td>
+                <td>Coupe des barres (W) avant renforcement des arbalétriers.</td>
+                <td>Flambement immédiat des arbalétriers et ruine de la toiture.</td>
+            </tr>
+            <tr>
+                <td><strong>Points singuliers</strong></td>
+                <td>Trémie d'escalier ou Velux sans chevêtre de report de charge.</td>
+                <td>Affaissement des fermettes voisines surchargées.</td>
+            </tr>
+            <tr>
+                <td><strong>Assemblages</strong></td>
+                <td>Boulonnage avec jeu excessif ou vis trop courtes.</td>
+                <td>Déformation de la structure par glissement des assemblages.</td>
+            </tr>
+            <tr>
+                <td><strong>Plancher</strong></td>
+                <td>Solives sous-dimensionnées ou non entretoisées.</td>
+                <td>Plancher "mou", fissuration du plafond de l'étage inférieur.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Situation :</strong> Quel problème rencontrez-vous ?</p>
+            <button class="btn" onclick="diagnostic('coupe')">Barres coupées sans renfort</button>
+            <button class="btn" onclick="diagnostic('plafond')">Plafond du RDC fissuré</button>
+            <button class="btn" onclick="diagnostic('mou')">Nouveau plancher vibre</button>
+            <button class="btn" onclick="diagnostic('escalier')">Ouverture trémie escalier</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Procédure</h2>
+
+        <h3>1. Conception (Comme une charpente neuve)</h3>
+        <ul>
+            <li>Calcul obligatoire par un BET spécialisé (vérifier les charges + séisme).</li>
+            <li>Prévoir : Renforcement des arbalétriers, création d'entraits porteurs, jambes de force et poutres
+                autoporteuses.</li>
+        </ul>
+
+        <h3>2. Phasage des Travaux (Ordre vital)</h3>
+        <ol>
+            <li>Renforcer les arbalétriers et poser les jambes de force.</li>
+            <li>Créer le nouveau plancher porteur indépendant.</li>
+            <li><strong>SEULEMENT APRÈS :</strong> Supprimer les triangulations centrales (le W).</li>
+        </ol>
+
+        <h3>3. Points de vigilance</h3>
+        <ul>
+            <li><strong>Assemblages :</strong> Serrage parfait, pas de jeu.</li>
+            <li><strong>Contreventement :</strong> Ne jamais laisser la charpente sans contreventement (poser les
+                nouveaux ou des provisoires avant d'enlever les anciens).</li>
+            <li><strong>Ancrage :</strong> Fixation solide des poutres longitudinales dans les pignons maçonnés.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Interdit : Couper le "W" (triangulation) pour faire de la place AVANT d'avoir posé et
+                fixé tous les renforts. C'est l'effondrement assuré.</li>
+            <li class="good">✅ Obligatoire : Recourir systématiquement à une note de calcul (BET) et respecter
+                scrupuleusement le phasage des travaux pour maintenir la stabilité à tout instant.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.02 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'coupe': res = "👉 DANGER DE MORT : Étayer d'urgence. La stabilité est rompue."; break;
+                case 'plafond': res = "👉 Cause : Le nouveau plancher pèse sur l'ancien plafond ou les entraits fléchissent. Renfort insuffisant."; break;
+                case 'mou': res = "👉 Cause : Solivage sous-dimensionné ou absence d'entretoises."; break;
+                case 'escalier': res = "👉 Action : Créer un chevêtre pour reporter la charge sur les fermettes voisines doublées/renforcées."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

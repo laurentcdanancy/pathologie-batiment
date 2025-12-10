@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fermettes Industrielles : Déformations et Stabilité</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Déformations de Fermettes Industrielles</h1>
+        <p>Conception, Normes et Prévention des désordres</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Une couverture présentant des tuiles désalignées ou des ondulations est le signe d'une déformation de la
+            charpente.</p>
+        <p><strong>Attention :</strong> Une fermette qui se serait déformée pendant le transport ou le stockage
+            (fermette gauche) se déformera anormalement une fois en charge. Elle ne doit pas être posée.</p>
+    </section>
+
+    <section>
+        <h2>II. Les Causes des Déformations</h2>
+        <table>
+            <tr>
+                <th>Pathologie</th>
+                <th>Mécanisme</th>
+                <th>Conséquence</th>
+            </tr>
+            <tr>
+                <td><strong>Flambement</strong></td>
+                <td>Les pièces comprimées (arbalétriers) plient sous la charge (bois fin ~36mm).</td>
+                <td>Déformation en chaîne (effet domino).</td>
+            </tr>
+            <tr>
+                <td><strong>Déversement</strong></td>
+                <td>Bascule latérale de l'ensemble de la charpente.</td>
+                <td>Risque d'effondrement global, surtout par temps de vent.</td>
+            </tr>
+            <tr>
+                <td><strong>Erreur de Calcul</strong></td>
+                <td>Oubli des charges (neige, cheminée) ou effet de site.</td>
+                <td>Rupture aux points singuliers.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le contexte ?</p>
+            <button class="btn" onclick="diagnostic('vague')">Toiture "ondulée"</button>
+            <button class="btn" onclick="diagnostic('renovation')">Coupe pour aménagement</button>
+            <button class="btn" onclick="diagnostic('transport')">Fermette tordue à la livraison</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Normes et Bonnes Pratiques</h2>
+        <p>Le respect des règles de l'art (DTU 31.3 et Eurocode 5) est impératif.</p>
+
+        <h3>1. Conception et Calculs</h3>
+        <ul>
+            <li>Prendre en compte les <strong>conditions du site</strong> (altitude, neige, vent, effet de site).</li>
+            <li>Intégrer les charges spécifiques (souches de cheminée, accumulation de neige).</li>
+            <li>Vérifier le traitement préalable des bois (termites, insectes, champignons).</li>
+        </ul>
+
+        <h3>2. Transport et Réception</h3>
+        <ul>
+            <li class="danger">Ne jamais poser une fermette déformée ou gauchie par un mauvais stockage/transport.</li>
+        </ul>
+
+        <h3>3. Mise en œuvre (Le plan de pose)</h3>
+        <p>Le plan fourni par le fabricant doit être explicite. Les poseurs doivent être formés à sa lecture.</p>
+        <ul>
+            <li><strong>Aplomb :</strong> Veiller à la parfaite verticalité des fermettes.</li>
+            <li><strong>Fixation :</strong> Soigner les ancrages, surtout en zone sismique.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. Les Dispositifs de Stabilité (Couleurs types)</h2>
+        <p>Pour s'opposer aux déformations, trois types de renforts sont indispensables :</p>
+        <ul>
+            <li>🔴 <strong>Antiflambement :</strong> Barres reliant les arbalétriers pour empêcher leur flexion.</li>
+            <li>🔵 <strong>Contreventement :</strong> Barres diagonales assurant la stabilité générale (contre le vent).
+            </li>
+            <li>🟢 <strong>Lisses filantes :</strong> Barres continues pour maintenir l'écartement et solidariser les
+                nœuds.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>VI. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Interdit : Modifier ou couper une fermette en rénovation sans note de calcul spécifique
+                (risque d'effondrement).</li>
+            <li class="good">✅ Obligatoire : Respecter scrupuleusement le plan de pose (disposition des barres de
+                stabilité) et les normes (DTU 31.3 / Eurocode 5).</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche C.04 (AQC) - Toitures et Charpentes.
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'vague': res = "👉 Diagnostic : Flambement probable. Vérifier la présence des barres d'antiflambement."; break;
+                case 'renovation': res = "👉 Danger : Interdit de couper sans renfort calculé par bureau d'étude."; break;
+                case 'transport': res = "👉 Action : Refuser la pose. Une fermette gauche se déformera anormalement en charge."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

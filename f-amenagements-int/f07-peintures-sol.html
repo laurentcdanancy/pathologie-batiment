@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Désordres des peintures de sol : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #34495e, #2c3e50);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #34495e;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #34495e;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            background: #2c3e50;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Désordres des peintures de sol</h1>
+        <p>Aménagements intérieurs : Cloquages, fissurations et décollements</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Les peintures de sol présentent fréquemment :</p>
+        <ul>
+            <li>❌ Cloques ou bulles en surface.</li>
+            <li>❌ Fissuration du revêtement.</li>
+            <li>❌ Décollement par plaques.</li>
+            <li>❌ Perte d’adhérence et usure prématurée.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Type de défaut</th>
+                <th>Problème technique</th>
+                <th>Cause racine</th>
+            </tr>
+            <tr>
+                <td><strong>Support</strong></td>
+                <td>Humidité ou pollution de surface.</td>
+                <td>Support mal préparé, non sec, présence de poussières ou graisses.</td>
+            </tr>
+            <tr>
+                <td><strong>Produit</strong></td>
+                <td>Inadaptation de la peinture.</td>
+                <td>Produit non conforme au support ou à l’usage.</td>
+            </tr>
+            <tr>
+                <td><strong>Application</strong></td>
+                <td>Décollement / cloquage.</td>
+                <td>Épaisseur excessive, mauvaise préparation, conditions climatiques défavorables.</td>
+            </tr>
+            <tr>
+                <td><strong>Entretien</strong></td>
+                <td>Usure rapide.</td>
+                <td>Nettoyage agressif, absence de protection, charges lourdes.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel est le symptôme ?</p>
+            <button class="btn" onclick="diagnostic('support')">Support humide / mal préparé</button>
+            <button class="btn" onclick="diagnostic('produit')">Peinture inadaptée</button>
+            <button class="btn" onclick="diagnostic('application')">Cloques / décollement</button>
+            <button class="btn" onclick="diagnostic('entretien')">Usure rapide</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes pratiques & Prévention</h2>
+        <ul>
+            <li><strong>Support :</strong> Nettoyer, sécher et préparer soigneusement avant application.</li>
+            <li><strong>Produit :</strong> Choisir peinture adaptée au support et à l’usage (trafic, humidité).</li>
+            <li><strong>Application :</strong> Respecter conditions de température et hygrométrie, appliquer en couches
+                régulières.</li>
+            <li><strong>Entretien :</strong> Employer produits de nettoyage adaptés, éviter charges excessives.</li>
+            <li><strong>Normes :</strong> Respecter prescriptions techniques et DTU relatifs aux revêtements de sol.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Appliquer sur support humide, utiliser peinture inadaptée, négliger conditions
+                de pose.</li>
+            <li class="good">✅ Essentiel : Préparer le support, choisir produit adapté, respecter conditions de mise en
+                œuvre.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche F.07 "Désordres des peintures de sol" (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'support': res = "👉 Support humide ou mal préparé : nettoyer, sécher et ragréer si nécessaire."; break;
+                case 'produit': res = "👉 Produit inadapté : choisir peinture conforme au support et à l’usage."; break;
+                case 'application': res = "👉 Application défectueuse : respecter conditions climatiques et appliquer en couches régulières."; break;
+                case 'entretien': res = "👉 Entretien agressif : utiliser produits adaptés et éviter charges lourdes."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>

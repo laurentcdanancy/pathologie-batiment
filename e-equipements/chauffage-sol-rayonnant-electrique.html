@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chauffage par le sol rayonnant électrique : Pathologies et Diagnostic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            background: #fff;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #eaeaea;
+        }
+
+        .danger {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        .diagnostic {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Chauffage par le sol rayonnant électrique</h1>
+        <p>Pathologies et diagnostic des planchers rayonnants électriques (PRÉ)</p>
+    </header>
+
+    <section>
+        <h2>I. Le Constat</h2>
+        <p>Le PRÉ est un plancher chauffant où la chaleur est produite par des câbles ou trames électriques incorporés
+            dans une chape ou un mortier.
+            La coordination entre corps d’état et le respect des contraintes thermiques sont essentiels pour éviter
+            fissurations, décollements et dysfonctionnements.</p>
+    </section>
+
+    <section>
+        <h2>II. Diagnostic : Causes principales</h2>
+        <table>
+            <tr>
+                <th>Désordre</th>
+                <th>Origine</th>
+                <th>Conséquences</th>
+            </tr>
+            <tr>
+                <td><strong>Fissuration carrelage</strong></td>
+                <td>Non-respect mise en chauffe, mortier mal dosé, absence de joints de fractionnement.</td>
+                <td>Microfissures, fissures généralisées, désaffleurements.</td>
+            </tr>
+            <tr>
+                <td><strong>Décollement carrelage</strong></td>
+                <td>Humidité excessive chape sulfate de calcium, incompatibilité produits.</td>
+                <td>Revêtement non adhérent, zones décollées.</td>
+            </tr>
+            <tr>
+                <td><strong>Tassement/écrasement</strong></td>
+                <td>Isolant trop compressible ou mal posé.</td>
+                <td>Déformations, fissures en rives.</td>
+            </tr>
+            <tr>
+                <td><strong>Dysfonctionnement chauffage</strong></td>
+                <td>Défaut d’enrobage des trames, câbles trop hauts, absence régulation.</td>
+                <td>Chauffage partiel ou défaillant.</td>
+            </tr>
+            <tr>
+                <td><strong>Surchauffe surface</strong></td>
+                <td>Blocage rayonnement par tapis ou mobilier bas (&lt; 3 cm).</td>
+                <td>Microfissurations, dégradations revêtement.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>III. Diagnostic Interactif</h2>
+        <div class="diagnostic">
+            <p><strong>Observation :</strong> Quel désordre est constaté ?</p>
+            <button class="btn" onclick="diagnostic('fissure')">Fissuration carrelage</button>
+            <button class="btn" onclick="diagnostic('decollement')">Décollement carrelage</button>
+            <button class="btn" onclick="diagnostic('tassement')">Tassement/écrasement</button>
+            <button class="btn" onclick="diagnostic('chauffage')">Dysfonctionnement chauffage</button>
+            <button class="btn" onclick="diagnostic('surchauffe')">Surchauffe surface</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2>IV. Bonnes Pratiques & Prévention</h2>
+        <ul>
+            <li>Respecter mise en chauffe préalable et progressive (CPT 3606-V3).</li>
+            <li>Employer isolants SC1 ou SC2 conformes DTU 52.10.</li>
+            <li>Température surfacique &lt; 28 ℃, câbles régulés.</li>
+            <li>Établir plan de calepinage des câbles et informer utilisateur.</li>
+            <li>Respecter épaisseurs et dosages chapes, joints de fractionnement.</li>
+            <li>Éviter blocage rayonnement par mobilier ou tapis.</li>
+            <li>Se conformer aux Avis Techniques et DTU associés.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>V. La règle d’or</h2>
+        <ul>
+            <li class="danger">❌ Danger : Absence de mise en chauffe, isolant compressible, câbles mal enrobés, mobilier
+                bloquant rayonnement.</li>
+            <li class="good">✅ Essentiel : Respecter CPT 3606-V3, DTU 52.10, assurer coordination et informer maître
+                d’ouvrage.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 – Résumé technique basé sur la Fiche E.05 "Chauffage par le sol par plancher rayonnant électrique"
+        (AQC).
+    </footer>
+
+    <script>
+        function diagnostic(type) {
+            let res = "";
+            switch (type) {
+                case 'fissure': res = "👉 Fissuration carrelage : non-respect mise en chauffe, mortier mal dosé, absence de joints."; break;
+                case 'decollement': res = "👉 Décollement carrelage : humidité excessive chape, incompatibilité produits."; break;
+                case 'tassement': res = "👉 Tassement/écrasement : isolant trop compressible ou mal posé."; break;
+                case 'chauffage': res = "👉 Dysfonctionnement chauffage : défaut d’enrobage des trames, câbles trop hauts."; break;
+                case 'surchauffe': res = "👉 Surchauffe surface : blocage rayonnement par tapis ou mobilier bas."; break;
+            }
+            document.getElementById("result").innerText = res;
+        }
+    </script>
+</body>
+
+</html>
